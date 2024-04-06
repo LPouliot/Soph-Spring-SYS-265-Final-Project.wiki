@@ -74,9 +74,19 @@ Pull up search and enter Active Directory Users and Computers
 ***
 # DNS Manager 
 
-Head back to Server Manager > DNS > Click on DC01-row to access DNS Manager. Add the following to the DNS Foward and Reverse Lookup Zones
-* Mgmt01-row - 172.16.1.14
-* dc01-row - 
+Head back to Server Manager > DNS > Click on DC01-row to access DNS Manager. 
+
+Go into Reverse Lookup Zone > Click New Zone 
+* Configure a new zone with the Network ID of 172.16.1
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/8387f473-1b9b-4523-bccb-c1fc5725b4b2)
+
+Go into Forward Lookup Zone > backrow.local 
+* Enter every VM that was saved and check  Update associated pointer (PTR) record 
+* Refresh the page and make sure the IP addresses were added to the Reverse Lookup Zone
+
+
+
 
 
 
