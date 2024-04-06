@@ -8,7 +8,7 @@ Welcome to the Soph-Spring-SYS-265-Final-Project wiki!
 | docker01| 172.16.1.5| Unbuntu Docker Server | |
 | dhcp01 | 172.16.1.10| CentOS 7 DHCP | |
 | dhcp02| 172.16.1.11 | CentOS 7 DHCP | |   
-| dc01 | 172.16.1.12| | Windows Server 2019 | |  
+| dc01 | 172.16.1.12 | Windows Server 2019 | |  
 | dc02 | 172.16.1.13 |  Windows Server 2019 | |
 | mgmt01 | 172.16.1.14 |  Windows Server 2019 GUI| |
 | wks01 | 172.16.1.100 | Windows 10 | |
