@@ -16,7 +16,7 @@ Welcome to the Soph-Spring-SYS-265-Final-Project wiki!
 | mgmt02 | 172.16.1.60 |  |
 | dfs01 | 192.168.9.0 |  |
 | dfs02 | 192.168.9.0 |  |
-| util01 | 192.168.9.0 | 255.255.255.0 |
+| util01 | 192.168.9.0 | |
 
 
 em0 (WAN) and em1 (LAN) configured according to proper IP and network adapters
