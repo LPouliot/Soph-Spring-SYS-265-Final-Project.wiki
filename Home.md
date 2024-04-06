@@ -3,7 +3,7 @@ Welcome to the Soph-Spring-SYS-265-Final-Project wiki!
 ## Final Project VMs
 
 | Hostname | IP | Description | Notes |
-| -------- | --------------- | ----------- | ---------- | ------ |
+| -------- | --------------- | ----------- | ---------- |
 | fw01 | 10.0.17.26 + 172.16.1.2 | PFSense Firewall | | 
 | docker01| 172.16.1.5| Unbuntu Docker Server | |
 | dhcp01 | 172.16.1.10| CentOS 7 DHCP | |
