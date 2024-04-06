@@ -18,3 +18,9 @@ In dc01-row making sure we can ping properly we can now set up or AD+DS and Doma
 2. Our first install command is `Install-WindowsFeature AD-Domain-Services -IncludeManagementTools` this command will install our AD+DS services and our managment tool that will be used on our mgmnt-row machines.
 3. To create our domain backrow we use `Install-ADDSForest -DomainName backrow.local` 
 4. Follow prompts for a restart of `dc01-row`.
+
+***
+
+After completing these steps, continue from [this point](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Mmgmt01-Configuration#domain-joining) in the mgmt01-row documentation.
+
+Additionally, [wks01-row](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Firewall-Configuration-Documenation#workstation-01-configurations) and [wks02](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Firewall-Configuration-Documenation#workstation-02-configurations) should be configured and can now join the domain.  
