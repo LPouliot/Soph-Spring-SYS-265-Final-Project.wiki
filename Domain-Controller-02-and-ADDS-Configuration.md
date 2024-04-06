@@ -21,6 +21,11 @@ Now with a configured dc02-row box we can add our ADDS Domain Tools and Create a
 4. After this command has been run properly there will be a prompt and requires the user to type Y
 5. This will prompt a restart and after dc02-row has rebooted it will have joined the domain and will be promoted.
 
+# On mgmt01-row
+We now need to add dc02-row to our Server Manager dashboard and change its management status.
+1. Signed in using our row-adm domain user we can access Server Manager
+2. In Server Manager you can right click All Servers and add a server this will open up another window where you can search for the dc02-row box and add it to our Server Manager
+3. After dc02-diego has been added you have to right click the entry and then naviagte to Manage As, this will prompt you with a credential window and you have to sign in with backrow\administrator credentials. This will allow the for proper configuration within Server Manager
 
 
 Additionally, [mgmnt01-row](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Mmgmt01-Configuration) should now see two domain controllers on the Server Manager Active Directory.
