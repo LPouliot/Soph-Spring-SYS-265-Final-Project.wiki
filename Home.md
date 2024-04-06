@@ -2,22 +2,24 @@ Welcome to the Soph-Spring-SYS-265-Final-Project wiki!
 
 ## Final Project VMs
 
-| Hostname | IP | Description | 
-| -------- | --------------- | ----------- |  
-| fw01 | 10.0.17.26 + 172.16.1.2 | |   
-| docker01| 172.16.1.5|  | 
-| dhcp01 | 172.16.1.10| |  
-| dhcp02| 172.16.1.11 | |   
-| dc01 | 172.16.1.12| |     
-| dc02 | 172.16.1.13 |  |
-| mgmt01 | 172.16.1.14 |  |
-| wks01 | 172.16.1.100 |  |
-| wks02 | 172.16.1.101 |  |
-| mgmt02 | 172.16.1.60 |  |
-| dfs01 | 192.168.9.0 |  |
-| dfs02 | 192.168.9.0 |  |
-| util01 | 192.168.9.0 | |
+| Hostname | IP | Description | Notes |
+| -------- | --------------- | ----------- | ---------- | ------ |
+| fw01 | 10.0.17.26 + 172.16.1.2 | PFSense Firewall | | 
+| docker01| 172.16.1.5| Unbuntu Docker Server | |
+| dhcp01 | 172.16.1.10| CentOS 7 DHCP | |
+| dhcp02| 172.16.1.11 | CentOS 7 DHCP | |   
+| dc01 | 172.16.1.12| | Windows Server 2019 | |  
+| dc02 | 172.16.1.13 |  Windows Server 2019 | |
+| mgmt01 | 172.16.1.14 |  Windows Server 2019 GUI| |
+| wks01 | 172.16.1.100 | Windows 10| |
+| wks02 | 172.16.1.101 | Windows 10 | |
+| mgmt02 | 172.16.1.60 | Unbuntu Ansible/Network Manager | |
+| dfs01 | 192.168.9.0 | Windows Server 2019/Distributed File System | |
+| dfs02 | 192.168.9.0 | Windows Server 2019/Distributed File System  | |
+| util01 | 172.16.1.15  | CentOS 7 | |
 
+
+***
 
 em0 (WAN) and em1 (LAN) configured according to proper IP and network adapters
 
