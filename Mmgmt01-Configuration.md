@@ -1,11 +1,11 @@
 # Milestone 1
 This part of Milestone 1 will walk through the configuration of our mgmt01-row VM:
-* IP 172.16.1.14
-* Host name mgmt01-row
-* Gateway 172.16.1.2
-* DNS 8.8.8.8
-* Host backrow.local
-* Subnet Mask 255.255.255.0
+* IP - 172.16.1.14
+* Host -  name mgmt01-row
+* Gateway - 172.16.1.2
+* DNS - 172.16.1.12
+* Host - backrow.local
+* Subnet Mask - 255.255.255.0
 
 ***
 # mgmt01-row configuration
@@ -51,7 +51,31 @@ Head to manage in the top right corner > add roles and features > features > add
 After installation is complete, add ad01 to the list of managed servers.
 * Right click on All Servers > Add Servers > type "dc" and click "find now" > select the file server hostname > After completion the all servers category should appear
 
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/6d7d2944-ee03-4878-b40a-e224a39c5d66)
 
+***
+# Active Directory Users 
+
+We are adding the new AD users:
+* row (normal user)
+* row-adm (named domain admin)
+* * Add -adm account to the Domain Admins group
+
+Head to manage in the top right corner > add roles and features > features > add the following:
+* Remote Server Administration Tools > Role Administration Tools > AD DS and AD LDS Tools
+
+Pull up search and enter Active Directory Users and Computers
+* backrow.local > Users > New > User 
+* Do this twice to add both normal and domain name users 
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/a2395dc7-29be-45aa-b6a7-f41ce3bc008d)
+
+***
+# DNS Manager 
+
+Head back to Server Manager > DNS > Click on DC01-row to access DNS Manager. Add the following to the DNS Foward and Reverse Lookup Zones
+* Mgmt01-row - 172.16.1.14
+* dc01-row - 
 
 
 
