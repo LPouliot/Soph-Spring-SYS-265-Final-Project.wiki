@@ -11,3 +11,12 @@ On server startup you're prompted with a the same password change for the main A
 4. Back on the main page we can config our time zone to EST by pressing 9. This will bring up a gui to change the timezone.
 
 # dc02-row Redundancy ADDS Configuration
+Now with a configured dc02-row box we can add our ADDS Domain Tools and Create a redundant Active Directory.
+1. Start by opeing powershell on `dc02-row` by typing `powershell` in to the CLI
+2. These two commands were used in the Primary Domain Controller installation, the commands are `Install-WindowsFeature AD-Domain-Services -IncludeManagementTools`. These commands install all the ADDS Domain tools
+3. Instead of creating a forest and domain name we need to promote the server to a domain controller in an existing domain
+   - The command istelf is made up of multiple operations `Install-ADDSDomainController -InstallDns -Credential (Get-Credential <DomainName\Administrator>) -DomainName <DomainName> -SafeModeAdministratorPassword (ConvertTo-SecureString -AsPlainText "<Administrator Password>" -Force)`
+   - The fields with the DomainaName would be changed with backrow.local and the user being used for the credentials is the backrow\administrator
+   - There is a field for password where it has to be typed out in plain text this feild would benefit from an automated action. 
+4. After this command has been run properly there will be a prompt and requires the user to type Y
+5. This will prompt a restart and after dc02-row has rebooted it will have joined the domain and will be promoted.
