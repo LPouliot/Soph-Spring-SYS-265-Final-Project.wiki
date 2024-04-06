@@ -7,6 +7,8 @@ This part of Milestone 1 will walk through the configuration of our mgmt01-row V
 * Host - backrow.local
 * Subnet Mask - 255.255.255.0
 
+Additionally, we will be configuring the active directory zone and DNS capabilities on ad01-row through mgmt01-row's Server Manager. 
+
 ***
 # mgmt01-row configuration
 Remember to take a snapshot and connect the network adapters before starting!
@@ -41,9 +43,8 @@ Open up the server manager GUI
 * mgmt01-row will show up as itself in the "All Servers" section
 
 Head to manage in the top right corner > add roles and features > features > add the following:
-* Remote Server Administration Tools > Role Administration Tools > File Services Tools & DHCP Server Tools & DNS Server Tools
 
-![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/abb4b6b3-d32f-457e-a010-aafc99187881)
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113316987/598504c8-d71a-436c-81d4-d5368c302879)
 
 ***
 # Adding DC01
