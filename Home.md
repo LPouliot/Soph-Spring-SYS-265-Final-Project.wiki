@@ -1,6 +1,7 @@
-Welcome to the Soph-Spring-SYS-265-Final-Project wiki!
+# Introduction
+Welcome to the Soph-Spring-SYS-265-Final-Project Wiki! This project was completed by Lily Pouliot, Savannah Ciak, and Diego Perez as a final project for their SYS265 (System Administration II) class at Champlain College. Our goal was to build a medium-sized enterprise from scratch using VMs that were deployed to us on Vcenter. We were tasked with completing this using GitHub issues, wiki, labels, milestones and boards -- most of which were unfamiliar to us before this. This documentation will include comprehensive build documentation and verification tests in the form of a simplified Requirements Verification Traceability Matrix (RVTM). 
 
-## Final Project VMs
+# Final Project VMs
 
 | Hostname | IP | Description | Notes |
 | -------- | --------------- | ----------- | ---------- |
@@ -18,17 +19,4 @@ Welcome to the Soph-Spring-SYS-265-Final-Project wiki!
 | dfs02 | 192.168.9.0 | Windows Server 2019/Distributed File System  | |
 | util01 | 172.16.1.15  | CentOS 7 | |
 
-
 ***
-
-em0 (WAN) and em1 (LAN) configured according to proper IP and network adapters
-
-- [ ] WAN IP is [10.0.17.26/24](http://10.0.17.26/24)
-- [ ] WAN Upstream is 10.0.17.2
- Pfsense browser GUI to complete configuration
-- [ ] Hostname
-- [ ] Domain
-- [ ] Primary DNS Server (8.8.8.8 if DNS is not configured yet)
-- [ ] Uncheck block RFC1918 Private Networks (Step 4)
-- [ ] If you change the password, take steps to remember it
-- [ ] EST timezone
