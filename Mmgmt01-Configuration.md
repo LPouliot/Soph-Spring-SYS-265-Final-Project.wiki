@@ -1,7 +1,7 @@
 # Milestone 1
 This part of Milestone 1 will walk through the configuration of our mgmt01-row VM:
 * IP - 172.16.1.14
-* Host -  name mgmt01-row
+* Hostname - mgmt01-row
 * Gateway - 172.16.1.2
 * DNS - 172.16.1.12
 * Host - backrow.local
