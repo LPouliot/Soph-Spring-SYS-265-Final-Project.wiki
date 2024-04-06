@@ -2,12 +2,12 @@
 
 This part of Milestone 1 will walk through the configuration of our Mgmt01-row VM:
 
-IP - 172.16.1.14
-Host name - Mgmt01-row
-Gateway - 172.16.1.2
-DNS - 8.8.8.8
-Host - backrow.local
-Subnet Mask - 255.255.255.0
+* IP - 172.16.1.14
+* Host name - Mgmt01-row
+* Gateway - 172.16.1.2
+* DNS - 8.8.8.8
+* Host - backrow.local
+* Subnet Mask - 255.255.255.0
 
 ***
 
