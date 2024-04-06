@@ -28,6 +28,6 @@ We now need to add dc02-row to our Server Manager dashboard and change its manag
 3. After dc02-diego has been added you have to right click the entry and then naviagte to Manage As, this will prompt you with a credential window and you have to sign in with backrow\administrator credentials. This will allow the for proper configuration within Server Manager
 
 
-Additionally, [mgmnt01-row](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Mmgmt01-Configuration) should now see two domain controllers on the Server Manager Active Directory.
+Additionally, [mgmnt01-row](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Mmgmt01-Configuration) should now register two domain controllers on the Server Manager Active Directory Users and Computers.
 
 [Source](https://learn.microsoft.com/en-us/answers/questions/59818/how-to-install-secondary-domain-controller-as-serv)
