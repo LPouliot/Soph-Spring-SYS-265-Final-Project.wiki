@@ -1,9 +1,11 @@
 | Requirement | Description | Test | 
-| ------------ | -------------------------- | ---------------- |
-| Main Office | 192.168.0.0 | 255.255.252.0 |
-| Research Lab | 192.168.4.0 | 255.255.254.0 |
-| Manufacturing | 192.168.6.0 | 255.255.254.0 | 
-| Sales Office | 192.168.8.0 | 255.255.255.0 | 
-| Telecommuter VPN | 192.168.9.0 | 255.255.255.0 | 
+| ------ | -------------------------- | ------- |
+| Num.1| Description | 1 |
+| Num.2 | Description | 2 |
+| Num.3 | Description | 3 | 
+| Num.4 | Description | 4 | 
+| Num. | Description |  |
+| Num. | Description |  |
+| Num. | Description |  |
 
 
