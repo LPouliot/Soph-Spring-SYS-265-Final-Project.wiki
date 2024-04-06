@@ -49,6 +49,8 @@ Later, come back to wks01-row after following the steps in [Domain Controller 01
 * Go to Control Panel > System and Security > System > Change Settings > Change > Select member of domain and write in "backrow.local".
 * This will ask for a login, use backrow\administrator
 
+Additionally, enable ″File and Printer Sharing (echo request - incoming ICMPv4 traffic)″ for domain and private on Inbound and Outbound firewall rules on wks01-row. 
+
 ***
 # Continued: Firewall Configurations
 On a browser in wks01-row, navigate to https://172.16.1.2/ and login using admin/pfsense
@@ -80,3 +82,5 @@ Later, come back to wks02-row after following the steps in [Domain Controller 01
 * Change the DNS to 172.16.1.12
 * Go to Control Panel > System and Security > System > Change Settings > Change > Select member of domain and write in "backrow.local".
 * This will ask for a login, use backrow\administrator
+
+Additionally, enable ″File and Printer Sharing (echo request - incoming ICMPv4 traffic)″ for domain and private on Inbound and Outbound firewall rules on wks02-row. 
