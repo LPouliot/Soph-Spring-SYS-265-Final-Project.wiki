@@ -20,11 +20,20 @@ Remember to take a snapshot and connect the network adapters before starting!
    - 172.16.1.14 IP Address
    - 255.255.255.0 Subnet Mask
    - 172.16.1.2 Default Gateway 
-   - 8.8.8.8 DNS > ***Will change this later when AD-DNS is configured*** 
+   - 172.16.1.12 DNS ***This is important to be able to join the domain***
+ 
+***
+# Domain Joining 
+First, make sure to follow the steps in [Domain Controller 01 and ADDS Configuration](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Domain-Controller-01-and-ADDS-Configuration) to set up a forest and domain. 
+
+To join the domain on mgmt01-row, go to Control Panel > System and Security > System > Change Settings > Change > Select member of domain and write in "backrow.local"  
+* This will ask for a login, use backrow\administrator
+* System will reboot ***Make sure hostname and IP are accurate before this***
+
+After reboot, login as the domain administrator 
 
 ***
 # Server Manager
-
-
-
+Open up the server manager GUI
+* mgmt01-row will show up as itself in the "All Servers" section
 
