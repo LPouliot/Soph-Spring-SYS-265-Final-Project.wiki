@@ -17,8 +17,8 @@ Our goal was to build a medium-sized enterprise from scratch using VMs that were
 | wks01 | 172.16.1.100 | Windows 10 | |
 | wks02 | 172.16.1.101 | Windows 10 | |
 | mgmt02 | 172.16.1.60 | Unbuntu Ansible/Network Manager | |
-| dfs01 | 192.168.9.0 | Windows Server 2019/Distributed File System | |
-| dfs02 | 192.168.9.0 | Windows Server 2019/Distributed File System  | |
+| dfs01 | 172.16.1.80| Windows Server 2019/Distributed File System | |
+| dfs02 | 172.16.1.81 | Windows Server 2019/Distributed File System  | |
 | util01 | 172.16.1.15  | CentOS 7 | |
 
 ***
