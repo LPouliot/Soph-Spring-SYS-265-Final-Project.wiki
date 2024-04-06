@@ -45,6 +45,7 @@ Remember to take a snapshot and connect the network adapter to the LAN before st
    - 8.8.8.8 DNS > ***Will change this later when AD-DNS is configured*** 
 
 Later, come back to wks01-row after following the steps in [Domain Controller 01 and ADDS Configuration](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Domain-Controller-01-and-ADDS-Configuration) and join it to the domain:
+* Change the DNS to 172.16.1.12
 * Go to Control Panel > System and Security > System > Change Settings > Change > Select member of domain and write in "backrow.local".
 * This will ask for a login, use backrow\administrator
 
@@ -76,5 +77,6 @@ Remember to take a snapshot and connect the network adapter to the LAN before st
    - 8.8.8.8 DNS > ***Will change this later when AD-DNS is configured*** 
 
 Later, come back to wks02-row after following the steps in [Domain Controller 01 and ADDS Configuration](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Domain-Controller-01-and-ADDS-Configuration) and join it to the domain:
+* Change the DNS to 172.16.1.12
 * Go to Control Panel > System and Security > System > Change Settings > Change > Select member of domain and write in "backrow.local".
 * This will ask for a login, use backrow\administrator
