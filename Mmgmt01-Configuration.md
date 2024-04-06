@@ -30,9 +30,28 @@ To join the domain on mgmt01-row, go to Control Panel > System and Security > Sy
 * This will ask for a login, use backrow\administrator
 * System will reboot ***Make sure hostname and IP are accurate before this***
 
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/851a1118-f007-4fed-9d0a-0ef41c948a0e)
+
+
 After reboot, login as the domain administrator 
 
 ***
 # Server Manager
 Open up the server manager GUI
 * mgmt01-row will show up as itself in the "All Servers" section
+
+Head to manage in the top right corner > add roles and features > features > add the following:
+* Remote Server Administration Tools > Role Administration Tools > File Services Tools & DHCP Server Tools & DNS Server Tools
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/abb4b6b3-d32f-457e-a010-aafc99187881)
+
+***
+# Adding DC01
+
+After installation is complete, add ad01 to the list of managed servers.
+* Right click on All Servers > Add Servers > type "dc" and click "find now" > select the file server hostname > After completion the all servers category should appear
+
+
+
+
+
