@@ -56,3 +56,17 @@ On a browser in wks01-row, navigate to https://172.16.1.2/ and login using admin
 
 ***
 # Workstation 02 Configurations 
+Remember to take a snapshot and connect the network adapter to the LAN before starting! 
+* wks02-row, 172.16.1.101, Windows 10
+* Use default champuser login 
+
+1) Change the PC name to wks02-row in settings (type PC Name in the search bar, then "Rename this PC"). 
+2) Add a local admin user
+   - lusrmgr.msc (Account System Settings) > Users > Add New User (row-loc) > Password Never Expires
+   - Add row-loc to the Administrators Group 
+   - Disable champuser
+3) Manually configure the IPv4 settings on the workstation. Control Panel > Network and Internet > Network and Sharing Center > Ethernet 0 > Properties > IPv4 Properties > Internet Protocol Version 4
+   - 172.16.1.101 IP Address
+   - 255.255.255.0 Subnet Mask
+   - 172.16.1.2 Default Gateway 
+   - 8.8.8.8 DNS > ***Will change this later when AD-DNS is configured*** 
