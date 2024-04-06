@@ -10,7 +10,7 @@ This part of Milestone 1 will walk through the configuration of our mgmt01-row V
 Additionally, we will be configuring the active directory zone and DNS capabilities on ad01-row through mgmt01-row's Server Manager. 
 
 ***
-# mgmt01-row configuration
+# Mgmt01-row configuration
 Remember to take a snapshot and connect the network adapters before starting!
 
 1) Change the PC name to mgmt01-row in settings (type PC Name in the search bar, then "Rename this PC"). 
