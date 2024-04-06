@@ -1,9 +1,9 @@
 # Milestone 1: Firewall Routing and Workstation Setup
 This part of Milestone 1 will walk through the configuration of our PfSense Firewall and our two Windows workstations:
-* fw01, 10.0.17.26 (WAN) + 172.16.1.2 (LAN), PfSense
+* fw01-row, 10.0.17.26 (WAN) + 172.16.1.2 (LAN), PfSense
   - WAN's upstream gateway is 10.0.17.2
-* wks01, 172.16.1.100, Windows 10
-* wks02, 172.16.1.101, Windows 10
+* wks01-row, 172.16.1.100, Windows 10
+* wks02-row, 172.16.1.101, Windows 10
 
 ***
 # Firewall Configurations
@@ -25,7 +25,34 @@ At the end, it should look like the image below:
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113316987/e2235ad5-6c48-452a-983b-85c9536d19f2)
 
+We now need to use the web GUI for PfSense to continue with firewall configuration, so we will set up Workstation 01 first. 
+
 ***
 # Workstation 01 Configurations 
 Remember to take a snapshot and connect the network adapter to the LAN before starting! 
-* 
+* wks01-row, 172.16.1.100, Windows 10
+* Use default champuser login 
+
+1) Change the PC name to wks01-row in settings (type PC Name in the search bar, then "Rename this PC"). 
+2) Add a local admin user
+   - lusrmgr.msc (Account System Settings) > Users > Add New User (row-loc) > Password Never Expires
+   - Add row-loc to the Administrators Group 
+   - Disable champuser
+3) Manually configure the IPv4 settings on the workstation. Control Panel > Network and Internet > Network and Sharing Center > Ethernet 0 > Properties > IPv4 Properties > Internet Protocol Version 4
+   - 172.16.1.100 IP Address
+   - 255.255.255.0 Subnet Mask
+   - 172.16.1.2 Default Gateway 
+   - 8.8.8.8 DNS > ***Will change this later when AD-DNS is configured*** 
+
+***
+# Continued: Firewall Configurations
+On a browser in wks01-row, navigate to https://172.16.1.2/ and login using admin/pfsense
+* hostname: fw01-row
+* domain: backrow.local
+* Primary DNS server 8.8.8.8 > ***Will change this later when AD-DNS is configured*** 
+* Uncheck block RFC1918 Private Networks (Step 4)
+* Change the password, take steps to remember it
+* EST timezone 
+
+***
+# Workstation 02 Configurations 
