@@ -36,4 +36,3 @@ After reboot, login as the domain administrator
 # Server Manager
 Open up the server manager GUI
 * mgmt01-row will show up as itself in the "All Servers" section
-
