@@ -22,4 +22,7 @@ Now with a configured dc02-row box we can add our ADDS Domain Tools and Create a
 5. This will prompt a restart and after dc02-row has rebooted it will have joined the domain and will be promoted.
 
 
+
+Additionally, [mgmnt01-row]() should now see two domain controllers on the Server Manager Active Directory.
+
 [Source](https://learn.microsoft.com/en-us/answers/questions/59818/how-to-install-secondary-domain-controller-as-serv)
