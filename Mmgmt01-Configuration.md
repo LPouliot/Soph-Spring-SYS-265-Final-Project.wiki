@@ -81,10 +81,14 @@ Go into Reverse Lookup Zone > Click New Zone
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/8387f473-1b9b-4523-bccb-c1fc5725b4b2)
 
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/a1d607df-aaf7-44ff-9247-46383f336a4b)
+
+
 Go into Forward Lookup Zone > backrow.local 
 * Enter every VM that was saved and check  Update associated pointer (PTR) record 
 * Refresh the page and make sure the IP addresses were added to the Reverse Lookup Zone
 
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/5b3e4a97-6325-4613-8c4f-b60413783ac0)
 
 
 
