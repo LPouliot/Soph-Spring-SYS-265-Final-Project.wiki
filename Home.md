@@ -7,7 +7,7 @@ Our goal was to build a medium-sized enterprise from scratch using VMs that were
 
 | Hostname | IP | Description | Notes |
 | -------- | --------------- | ----------- | ---------- |
-| fw01 | 10.0.17.26 + 172.16.1.2 | PFSense Firewall | | 
+| fw01 | 10.0.17.26 (WAN) + 172.16.1.2 (LAN) | PFSense Firewall | | 
 | docker01| 172.16.1.5| Unbuntu Docker Server | |
 | dhcp01 | 172.16.1.10| CentOS 7 DHCP | |
 | dhcp02| 172.16.1.11 | CentOS 7 DHCP | |   
