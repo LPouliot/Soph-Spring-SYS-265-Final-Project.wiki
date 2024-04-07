@@ -24,7 +24,8 @@ Our goal was to build a medium-sized enterprise from scratch using VMs that were
 ***
 
 # Verification Traceability
-[RVTM](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Verification-Traceability) Documentation 
+
+### [RVTM](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Verification-Traceability) Documentation 
 
 This page includes the RVTM table, hyperlinks to verification tests, and hyperlinks to build documentations
 
