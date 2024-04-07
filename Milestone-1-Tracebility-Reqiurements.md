@@ -41,8 +41,13 @@ https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/d
 
 All Windows Systems are joined to the domain (dfs1 and dfs2 not configured at this point)
 
-***
-# RVTM 5.3
+<img width="649" alt="Screen Shot 2024-04-06 at 8 13 38 PM" src="https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/112894794/7c93a28a-d3e4-47df-a7e6-2969c97d70ad">
 
-One Linux system is joined to the domain. 
+<img width="649" alt="Screen Shot 2024-04-06 at 8 13 54 PM" src="https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/112894794/aa37fb43-3c7b-43cb-b7a1-98adcc9552c2">
+
+
+
+
+***
+
 
