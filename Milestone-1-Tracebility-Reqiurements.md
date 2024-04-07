@@ -40,6 +40,12 @@ https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/d
 
 [MGMT1](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Mmgmt01-Configuration), [DC1](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Domain-Controller-01-and-ADDS-Configuration), [DC2](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Domain-Controller-02-and-ADDS-Configuration), and workstations [wks01](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Firewall-Configuration-Documenation#workstation-01-configurations) [wks02](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Firewall-Configuration-Documenation#workstation-02-configurations) are in the active directory. 
 
+
+<img width="649" alt="Screen Shot 2024-04-06 at 8 22 43 PM" src="https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/112894794/71f8cdd4-0876-428a-8e12-60f61807433c">
+
+<img width="649" alt="Screen Shot 2024-04-06 at 8 22 52 PM" src="https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/112894794/4414d4ad-1785-417d-83c4-16439d6b55f0">
+
+
 ***
 # RVTM 5.2 
 
