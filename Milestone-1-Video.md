@@ -1,6 +1,6 @@
-# Milestone 1 Final Video Requirements
+# Milestone 1 Final Traceability Requirements
 
-### Expectations:
+## Expectations:
 
 * Routing works (systems can talk to one another and route to the internet)
 * Domain Users are created
@@ -8,7 +8,7 @@
 * Redundant ADDS (this means that either can be down and that domain services are still
 provided)
 
-### Deligations:
+## Deligations:
 
 * Routing - Lily
   * Show all VMs pinging each other and then pinging Google
@@ -18,8 +18,6 @@ provided)
   * Show that wks1 and Wks2 are on the domain and maybe show how they are
 * Redundant ADD - Savannah 
   * Little test showing that everything still works even if one the AD domains is down
-
-
 
 
 ***
@@ -32,4 +30,19 @@ https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/d
 # RVTM 1.2
 
 https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/ddadd48c-ae50-4139-894e-7410daf8093b
+
+***
+# RVTM 5.1
+
+[MGMT1](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Mmgmt01-Configuration), [DC1](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Domain-Controller-01-and-ADDS-Configuration), [DC2](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Domain-Controller-02-and-ADDS-Configuration), and workstations [wks01](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Firewall-Configuration-Documenation#workstation-01-configurations) [wks02](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Firewall-Configuration-Documenation#workstation-02-configurations) are in the active directory. 
+
+***
+# RVTM 5.2 
+
+All Windows Systems are joined to the domain (dfs1 and dfs2 not configured at this point)
+
+***
+# RVTM 5.3
+
+One Linux system is joined to the domain. 
 
