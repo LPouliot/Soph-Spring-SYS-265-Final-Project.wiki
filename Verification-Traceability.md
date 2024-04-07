@@ -1,4 +1,4 @@
-The Requirements Verification Traceability Matrix (RVTM) below is organized in chronological order of completion. However, for grading purposes, they are numbered according to our professor's requriements. Videos will only be available to those with a Champlain College email.
+The Requirements Verification Traceability Matrix (RVTM) below is organized in chronological order of completion. However, for grading purposes, they are numbered according to our professor's requriements. 
 
 ***
 
