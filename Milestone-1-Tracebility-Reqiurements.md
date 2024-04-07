@@ -23,11 +23,15 @@ provided)
 ***
 # RVTM 1.1 
 
+Redundant AD infrastructure using DC2 when DC1 is turned down. We are still able to manage AD and login via W1 & W2 & MGMT1
+
 https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/dee09dd9-fcb4-4170-b0ff-3b08d0abc4e1
 
 
 ***
 # RVTM 1.2
+
+Redundant AD infrastructure using DC1 when DC2 is turned down. We are still able to manage AD and login via W1 & W2 & MGMT1
 
 https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/ddadd48c-ae50-4139-894e-7410daf8093b
 
