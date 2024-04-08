@@ -10,12 +10,13 @@ provided)
 
 ## Deligations:
 
-* Routing - Lily
+* Routing (LAN-LAN, LAN-WAN) - Lily
   * Show all VMs pinging each other and then pinging Google
 * Domain Users - Lily 
   * Go into Active Directory to show that the two users are there 
 * Main joined wks1 and wks2 - Diego 
   * Show that wks1 and Wks2 are on the domain and maybe show how they are
+* Reference Network Diagram - Diego
 * Redundant ADD - Savannah 
   * Little test showing that everything still works even if one the AD domains is down
 
