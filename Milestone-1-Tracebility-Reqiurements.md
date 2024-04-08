@@ -22,6 +22,7 @@ provided)
 * Domain Users - Lily 
   * Go into Active Directory to show that the two users are there 
   * Show off mgmt01-documentation 
+* Show off RVTM Table - Lily
 
 ***
 # Final Milestone 01 Submission Video 
