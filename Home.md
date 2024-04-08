@@ -13,7 +13,7 @@ Our goal was to build a medium-sized enterprise from scratch using VMs that were
 | dhcp02-row| 172.16.1.11 | CentOS 7 DHCP | |   
 | dc01-row | 172.16.1.12 | Windows Server 2019 | [[Domain Controller 01 and ADDS Configuration]] |  
 | dc02-row | 172.16.1.13 |  Windows Server 2019 | [[Domain Controller 02 and ADDS Configuration]] |
-| mgmt01-row | 172.16.1.14 |  Windows Server 2019 GUI| [[Mmgmt01 Configuration]] |
+| mgmt01-row | 172.16.1.14 |  Windows Server 2019 GUI| [Mmgmt01 Configuration](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Mgmt01-Configuration) |
 | wks01-row | 172.16.1.100 | Windows 10 | [Workstation 01 Configuration](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Firewall-Configuration-Documenation#workstation-01-configurations) |
 | wks02-row | 172.16.1.101 | Windows 10 | [Workstation 02 Configuration](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Firewall-Configuration-Documenation#workstation-02-configurations) |
 | mgmt02-row | 172.16.1.60 | Unbuntu Ansible/Network Manager | |
