@@ -36,7 +36,7 @@ This page includes the RVTM table, hyperlinks to verification tests, and hyperli
 ## Milestone 1
 
 
-![diagram](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/112894794/efadaed1-dd94-4a1b-b43a-1ba079667c71)
+![milestone1](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/112894794/ac78f1bd-9bac-4233-9ce8-5946e86db72f)
 
 
 ## Milestone 2
