@@ -14,7 +14,7 @@ VM Information:
 ***
 ## mgmt02 netplan Configuration 
 
-Change the default password of champuser (or your default user). Then, configure the [/etc/netplan/00-installer-config.yaml](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/blob/main/netplan_mgmt02.yaml) file to set the IP address, gateway, search domain. and DNS server. 
+Change the default password of champuser (or your default user). Then, configure the [/etc/netplan/00-installer-config.yaml](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/blob/main/mgmt02-row/00-installer-config.yaml) file to set the IP address, gateway, search domain. and DNS server. 
 ```
 cd /etc/netplan
 sudo vi 00-installer-config.yaml
@@ -132,7 +132,7 @@ usermod -aG sudo deployer
 * May have to run `usermod -aG wheel deployer` depending on CentOS7 vs. Ubuntu
 * Check that the deployer account on each Linux box you want to add to your ansible environment has this account with the same password that can elevate to root
 
-Create the file /etc/sudoers.d/sys265 and add the line `deployer ALL=(ALL) NOPASSWD: ALL`
+Create the file [/etc/sudoers.d/sys265](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/blob/main/mgmt02-row/sys265) and add the line `deployer ALL=(ALL) NOPASSWD: ALL`
 
 ***
 As the deployer user on mgmt02-row (the Ansible controller), create an RSA keypair with a passphrase protected private key and using ssh-copy-id, add deployer@controller's public key to the deployer accounts on target Linux machines 
@@ -165,12 +165,23 @@ ansible all -m ping -i inventory.txt
 
 ***
 ## Testing Windows Ansible Connection
-Add the following file to the directory that the ansible commands are being run from the ansible controller (mgmt02-row): [ansible.cfg](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/blob/main/ansible.cfg)
+Add the following file to the directory that the ansible commands are being run from the ansible controller (mgmt02-row): [ansible.cfg](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/blob/main/mgmt02-row/ansible.cfg)
 
 Additionally, if running scripts is [disabled](https://www.oreilly.com/library/view/powershelltm-for-sharepoint/9780133392289/ch02lev1sec10.html), run `Set-ExecutionPolicy unrestricted`. 
 
-Edit the [inventory file]() to include mgmt01-row: 
+Edit the [inventory file](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/blob/main/mgmt02-row/inventory.txt) to include mgmt01-row: 
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113316987/0848bed5-1734-4349-b06b-f1aacf416e40)
 
+Open port 22/tcp on Windows VM via PowerShell (testing on mgmt01-row): 
+```
+netsh advfirewall firewall add rule name="Open Port 22" dir=in action=allow protocol=TCP localport=22
+netsh advfirewall firewall add rule name="Open Port 22" dir=out action=allow protocol=TCP localport=22
+```
 
+For Windows Ping: 
+```
+ansible management -i inventory.txt -m win_ping -u row-adm@backrow.local --ask-pass
+```
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113316987/80837c62-d6b1-4dcb-890c-a8663c695049)
