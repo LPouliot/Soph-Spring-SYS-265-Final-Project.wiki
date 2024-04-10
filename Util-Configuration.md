@@ -11,3 +11,6 @@ This part of Milestone 2 will walk through the configuration of our util-row VM:
 * Subnet Mask 255.255.255.0
 
 ***
+
+### Make sure the VM is connected through the LAN network adapter and there is a snapshot before anything changes. 
+
