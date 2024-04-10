@@ -167,4 +167,10 @@ ansible all -m ping -i inventory.txt
 ## Testing Windows Ansible Connection
 Add the following file to the directory that the ansible commands are being run from the ansible controller (mgmt02-row): [ansible.cfg](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/blob/main/ansible.cfg)
 
-Additonally, if running scripts is [disabled](https://www.oreilly.com/library/view/powershelltm-for-sharepoint/9780133392289/ch02lev1sec10.html), run `Set-ExecutionPolicy unrestricted`. 
+Additionally, if running scripts is [disabled](https://www.oreilly.com/library/view/powershelltm-for-sharepoint/9780133392289/ch02lev1sec10.html), run `Set-ExecutionPolicy unrestricted`. 
+
+Edit the [inventory file]() to include mgmt01-row: 
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113316987/0848bed5-1734-4349-b06b-f1aacf416e40)
+
+
