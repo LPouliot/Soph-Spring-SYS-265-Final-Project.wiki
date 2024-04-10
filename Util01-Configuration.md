@@ -25,7 +25,7 @@ This part of Milestone 2 will walk through the configuration of our util01-row V
 * DNS Servers 
 * Search Domains 
 
-![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/5fc36d12-5cd8-4edd-8add-89e24ba65451)
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/def664eb-d16a-458c-a91f-ea60a24913cd)
 
 ### Press OK > Back > Set system hostname 
 * change it to util01-row 
