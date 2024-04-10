@@ -59,6 +59,17 @@ This part of Milestone 2 will walk through the configuration of our util01-row V
 
 ## Adding util01-row to the DNS server 
 
+### Head over to Mgmt01-row VM 
+* Server Manager > DNS > Click on dc01-row > DNS Manager 
+* Forward Lookup Zones > backrow.local > click on New Host (A or AAAA)
+* Add the required information for the new host and include a PTR record 
+
+### The change on dc01 will update dc02 as the two active directories are in sync 
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/1f56b331-0fa0-4cda-b5b0-eb63c103537e)
+
+
+
 
 
 
