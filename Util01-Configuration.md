@@ -3,14 +3,45 @@
 # Milestone 2
 This part of Milestone 2 will walk through the configuration of our util01-row VM:
 
-* IP 172.16.1.15
+* IP 172.16.1.15/24
 * Hostname util01-row
 * Gateway 172.16.1.2
 * DNS 172.16.1.12
 * Host backrow.local
-* Subnet Mask 255.255.255.0
+
+### Make sure the VM is connected through the LAN network adapter and there is a snapshot before anything changes. 
+* Login using the default credentials
 
 ***
 
-### Make sure the VM is connected through the LAN network adapter and there is a snapshot before anything changes. 
+## Util01 Setup
+
+### Type nmtui to bring up Network Manager TUI
+* Edit a connection > edit 
+
+### Head over to IPv4 Configuration and change it from Automatic to Manual, then hit Show. Then add the following:
+* Addresses 
+* Gateway
+* DNS Servers 
+* Search Domains 
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/5fc36d12-5cd8-4edd-8add-89e24ba65451)
+
+### Press OK > Back > Set system hostname 
+* change it to util01-row 
+* then hit OK
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/185b4add-9643-4620-88b2-4a3f01555c88)
+
+
+
+
+
+
+
+
+
+
+
+
 
