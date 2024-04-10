@@ -71,8 +71,9 @@ This part of Milestone 2 will walk through the configuration of our util01-row V
 
 ***
 
-## Ansible stuff is here 
-### Since I don't want to lose stuff 
+## Ansible Stuff Is Here 
+
+ Since I don't want to lose stuff 
 
 [deploy_apache_server Ansible Galaxy](https://galaxy.ansible.com/ui/standalone/roles/allanroque/deploy_apache_server/documentation/)
 
