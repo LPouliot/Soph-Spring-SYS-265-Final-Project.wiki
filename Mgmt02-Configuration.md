@@ -92,7 +92,7 @@ sudo apt install ansible sshpass python3-paramiko
 
 ## Install OpenSSH on mgmt01, dc01, and dc02
 
-Run the following via PowerShell on mgmt01, dc01, and dc02
+Run the following via PowerShell on dc01 and dc02
 ```
 Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0
 Start-Service sshd
@@ -101,3 +101,29 @@ Set-ItemProperty "HKLM:\Software\Microsoft\Powershell\1\ShellIds" -Name ConsoleP
 New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force
 ```
 * Remember, on dc01 and dc02, run `powershell` to open up a PowerShell prompt within the CMD page
+
+mgmt01-row will throw an error if you try to run these commands. Instead, try these steps: 
+
+> Through my troubleshooting and research, I realized that the method of installing OpenSSH Server provided in the lab (PowerShell's Add-WindowsCapability cmdlet) was outdated and errors on occasion. Not much documentation is available on this issue. 
+> > Microsoft has also released a newer method to replace the PowerShell Add-WindowsCapability cmdlet --> .msi Windows Installer installation files. 
+
+After consulting other students in SYS-265, they recommended utilizing this [website](https://www.saotn.org/install-openssh-in-windows-server/#google_vignette) that I found in my research and using an OpenSSH for Windows release from the official PowerShell GitHub page. 
+1. Download the latest release from https://github.com/PowerShell/Win32-OpenSSH/releases 
+2. `Unblock-File .\Downloads\OpenSSH-Win64.zip`
+   - Might have to do this from non-administrator PowerShell 
+3. `Expand-Archive .\Downloads\OpenSSH-Win64.zip -DestinationPath .`
+4. `Copy-Item -Recurse .\OpenSSH-Win64\ 'C:\'`
+5. `&icacls C:\OpenSSH-Win64\libcrypto.dll /grant Everyone:RX`
+6. Run the install-sshd.ps1 from the folder: 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SYS265/assets/113316987/c6c9f077-dd8e-42bf-9a79-af1c49663165)
+* https://lazyadmin.nl/powershell/run-a-powershell-script/
+
+
+7. Set the startup to automatic
+  - `&sc.exe config sshd start= auto`
+  - `&sc.exe config ssh-agent start= auto`
+8. Start the OpenSSH Authentication Agent and SSH Server services
+   - `&sc.exe start sshd`
+   - `&sc.exe start ssh-agent`
+9. Open port 22/tcp on the firewall or create custom rule 
