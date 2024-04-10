@@ -109,6 +109,7 @@ mgmt01-row will throw an error if you try to run these commands. Instead, try th
 
 After consulting other students in SYS-265, they recommended utilizing this [website](https://www.saotn.org/install-openssh-in-windows-server/#google_vignette) that I found in my research and using an OpenSSH for Windows release from the official PowerShell GitHub page. 
 1. Download the latest release from https://github.com/PowerShell/Win32-OpenSSH/releases 
+   - `wget https://github.com/PowerShell/Win32-OpenSSH/releases/download/v9.5.0.0p1-Beta/OpenSSH-Win64.zip`
 2. `Unblock-File .\Downloads\OpenSSH-Win64.zip`
    - Might have to do this from non-administrator PowerShell 
 3. `Expand-Archive .\Downloads\OpenSSH-Win64.zip -DestinationPath .`
