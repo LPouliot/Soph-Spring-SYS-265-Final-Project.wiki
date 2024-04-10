@@ -146,3 +146,25 @@ ssh-add -t 14400
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113316987/059f4b01-59f4-4778-9dc6-9f50aa91117c)
 * Test passowrdless ssh from mgmt02-row as deployer to util01-row
+
+***
+## First Ansible Run 
+Check for proper Ansible connectivity and start the Ansible directory on the controller: 
+
+As deployer on mgmt02-row: 
+```
+cd ~
+mkdir -p ansible/roles
+cd ansible/
+echo util01-row >> inventory.txt
+cat inventory.txt
+ansible all -m ping -i inventory.txt
+```
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113316987/d1c8d60e-1e1e-49b6-b5b7-018ce2d180df)
+
+***
+## Testing Windows Ansible Connection
+Add the following file to the directory that the ansible commands are being run from the ansible controller (mgmt02-row): [ansible.cfg](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/blob/main/ansible.cfg)
+
+Additonally, if running scripts is [disabled](https://www.oreilly.com/library/view/powershelltm-for-sharepoint/9780133392289/ch02lev1sec10.html), run `Set-ExecutionPolicy unrestricted`. 
