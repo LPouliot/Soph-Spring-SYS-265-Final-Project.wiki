@@ -11,7 +11,7 @@ VM Information:
 
 ***
 # mgmt02 netplan configuration 
-Change the default password of champuser (or your default user). Then, configure the [/etc/netplan/00-installer-config.yaml]() file to set the 
+Change the default password of champuser (or your default user). Then, configure the [/etc/netplan/00-installer-config.yaml](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/blob/main/netplan_mgmt02.yaml) file to set the 
 
 ```
 sudo passwd champuser
