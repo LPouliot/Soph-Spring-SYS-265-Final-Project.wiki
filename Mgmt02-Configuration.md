@@ -54,16 +54,6 @@ sudo vi /etc/cloud/cloud.cfg
 sudo systemctl reboot
 ```
 
-***
-## mgmt02 Privileged User and DNS Configuration 
-
-```
-useradd deployer
-passwd deployer
-usermod -aG adm deployer
-usermod -aG sudo deployer
-```
-
 ***DNS Configuration***: Add the forward and reverse lookup for mgmt02-row (172.16.1.60) on dc01-row (if redundancy is set, should automatically update to dc02-row). 
 
 ***
@@ -127,3 +117,32 @@ After consulting other students in SYS-265, they recommended utilizing this [web
    - `&sc.exe start sshd`
    - `&sc.exe start ssh-agent`
 9. Open port 22/tcp on the firewall or create custom rule 
+
+***
+## PasswordLess Login on Linux Machines 
+For this part, I will be testing on mgmt02-row (Ansible Controller) and util01 
+
+Create a "deployer" user on each Linux box with the same password. 
+```
+adduser deployer
+passwd deployer
+usermod -aG adm deployer
+usermod -aG sudo deployer
+```
+* May have to run `usermod -aG wheel deployer` depending on CentOS7 vs. Ubuntu
+* Check that the deployer account on each Linux box you want to add to your ansible environment has this account with the same password that can elevate to root
+
+Create the file /etc/sudoers.d/sys265 and add the line `deployer ALL=(ALL) NOPASSWD: ALL`
+
+***
+As the deployer user on mgmt02-row (the Ansible controller), create an RSA keypair with a passphrase protected private key and using ssh-copy-id, add deployer@controller's public key to the deployer accounts on target Linux machines 
+
+```
+ssh-keygen
+ssh-copy-id -i ~/.ssh/id_rsa.pub username@hostname
+eval $(ssh-agent)
+ssh-add -t 14400
+```
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113316987/059f4b01-59f4-4778-9dc6-9f50aa91117c)
+* Test passowrdless ssh from mgmt02-row as deployer to util01-row
