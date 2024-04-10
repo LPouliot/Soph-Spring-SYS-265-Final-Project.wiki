@@ -169,15 +169,19 @@ ansible all -m ping -i inventory.txt
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113316987/d1c8d60e-1e1e-49b6-b5b7-018ce2d180df)
 
 ***
-## Testing Windows Ansible Connection
+## Testing Ansible Connection
 Add the following file to the directory that the ansible commands are being run from the ansible controller (mgmt02-row): [ansible.cfg](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/blob/main/mgmt02-row/ansible.cfg)
 
-Edit the [inventory file](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/blob/main/mgmt02-row/inventory.txt) to include windows and linux machines: 
-
+Edit the [inventory file](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/blob/main/mgmt02-row/inventory.txt) to include windows and linux machines. 
 
 For Windows Ping: 
 ```
 ansible windows -i inventory.txt -m win_ping -u row-adm@backrow.local --ask-pass
 ```
 
-![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113316987/cb401f80-999e-4fb4-bcb1-b476eebf64a2)
+For Linux Ping (with passwordless ssh configured): 
+```
+ansible linux -m ping -i inventory.txt
+```
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113316987/3b86eea3-78c3-455c-b36b-b1824b8a8cca)
