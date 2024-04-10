@@ -167,21 +167,12 @@ ansible all -m ping -i inventory.txt
 ## Testing Windows Ansible Connection
 Add the following file to the directory that the ansible commands are being run from the ansible controller (mgmt02-row): [ansible.cfg](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/blob/main/mgmt02-row/ansible.cfg)
 
-Additionally, if running scripts is [disabled](https://www.oreilly.com/library/view/powershelltm-for-sharepoint/9780133392289/ch02lev1sec10.html), run `Set-ExecutionPolicy unrestricted`. 
+Edit the [inventory file](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/blob/main/mgmt02-row/inventory.txt) to include windows and linux machines: 
 
-Edit the [inventory file](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/blob/main/mgmt02-row/inventory.txt) to include mgmt01-row: 
-
-![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113316987/0848bed5-1734-4349-b06b-f1aacf416e40)
-
-Open port 22/tcp on Windows VM via PowerShell (testing on mgmt01-row): 
-```
-netsh advfirewall firewall add rule name="Open Port 22" dir=in action=allow protocol=TCP localport=22
-netsh advfirewall firewall add rule name="Open Port 22" dir=out action=allow protocol=TCP localport=22
-```
 
 For Windows Ping: 
 ```
-ansible management -i inventory.txt -m win_ping -u row-adm@backrow.local --ask-pass
+ansible windows -i inventory.txt -m win_ping -u row-adm@backrow.local --ask-pass
 ```
 
-![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113316987/80837c62-d6b1-4dcb-890c-a8663c695049)
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113316987/cb401f80-999e-4fb4-bcb1-b476eebf64a2)
