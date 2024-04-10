@@ -84,7 +84,7 @@ This part of Milestone 2 will walk through the configuration of our util01-row V
 
 * [More notes from previous lab](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/wiki/Lab%E2%80%9006#sys265-lab05--automation-with-ansible)
 
-
+* [.yml example](https://github.com/savannahc502/SavC-TechJournal-SYS255/blob/main/final_lemp_local_install.yml#L20)
 
 
 
