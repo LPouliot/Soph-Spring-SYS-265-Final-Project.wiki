@@ -1,5 +1,7 @@
 # Milestone 2
 
+MGMT2 will be an Ansible controller system that can control the entire domain, with the exception of Windows workstations and the firewall. We should be able to run interactive commands against all these systems.
+
 VM Information: 
 * Ubuntu
 * IP 172.16.1.60
@@ -10,7 +12,7 @@ VM Information:
 * Subnet Mask 255.255.255.0
 
 ***
-# mgmt02 netplan Configuration 
+## mgmt02 netplan Configuration 
 
 Change the default password of champuser (or your default user). Then, configure the [/etc/netplan/00-installer-config.yaml](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/blob/main/netplan_mgmt02.yaml) file to set the IP address, gateway, search domain. and DNS server. 
 ```
@@ -26,8 +28,6 @@ ip route show
 ```
 
 ***
-# mgmt02-row Configurations 
-
 ## mgmt02 Hostname Configuration 
 
 ```
@@ -53,3 +53,51 @@ sudo vi /etc/cloud/cloud.cfg
 ```
 sudo systemctl reboot
 ```
+
+***
+## mgmt02 Privileged User and DNS Configuration 
+
+```
+useradd deployer
+passwd deployer
+usermod -aG adm deployer
+usermod -aG sudo deployer
+```
+
+***DNS Configuration***: Add the forward and reverse lookup for mgmt02-row (172.16.1.60) on dc01-row (if redundancy is set, should automatically update to dc02-row). 
+
+***
+## mgmt02 Domain Joining 
+
+```
+sudo apt-get install realmd
+realm discover backrow.local
+```
+
+Install all the required packets listed in this output. In my use case, run the following:
+```
+sudo apt-get update
+sudo apt install sssd sssd-tools libnss-sss libpam-sss adcli samba-common-bin oddjob oddjob-mkhomedir packagekit
+sudo realm join backrow.local
+```
+
+***
+# Installing Ansible and OpenSSH
+
+## Ansible on mgmt02-row
+
+```
+sudo apt install ansible sshpass python3-paramiko 
+```
+
+## Install OpenSSH on mgmt01, dc01, and dc02
+
+Run the following via PowerShell on mgmt01, dc01, and dc02
+```
+Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0
+Start-Service sshd
+Set-Service -Name sshd -StartupType 'Automatic'
+Set-ItemProperty "HKLM:\Software\Microsoft\Powershell\1\ShellIds" -Name ConsolePrompting -Value $true
+New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force
+```
+* Remember, on dc01 and dc02, run `powershell` to open up a PowerShell prompt within the CMD page
