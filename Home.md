@@ -19,7 +19,7 @@ Our goal was to build a medium-sized enterprise from scratch using VMs that were
 | mgmt02-row | 172.16.1.60 | Unbuntu Ansible/Network Manager | [mgmt02-row configuration as an Ansible DC](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Mgmt02-Configuration) |
 | dfs01-row | 172.16.1.80| Windows Server 2019/Distributed File System | |
 | dfs02-row | 172.16.1.81 | Windows Server 2019/Distributed File System  | |
-| util01-row | 172.16.1.15  | CentOS 7 | |
+| util01-row | 172.16.1.15  | CentOS 7 | [Util01-row Configuration](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Util01-Configuration) |
 
 ***
 
