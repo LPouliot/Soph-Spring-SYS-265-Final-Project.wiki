@@ -1,10 +1,10 @@
 # Util VM Configuration
 
 # Milestone 2
-This part of Milestone 2 will walk through the configuration of our util-row VM:
+This part of Milestone 2 will walk through the configuration of our util01-row VM:
 
 * IP 172.16.1.15
-* Hostname util-row
+* Hostname util01-row
 * Gateway 172.16.1.2
 * DNS 172.16.1.12
 * Host backrow.local
