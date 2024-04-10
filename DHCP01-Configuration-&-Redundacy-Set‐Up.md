@@ -7,6 +7,6 @@
    - IPv4 Configuration will be changed to Manual
    - Addresses will be configured to `172.16.1.10/24`
    - The Gateway field will be changed to `172.16.1.2`
-   - DNS servers will be configured to `172.16.1.2`
+   - DNS servers will be configured to `172.16.1.12`
 
 # dchp01 Redundancy Configuration
