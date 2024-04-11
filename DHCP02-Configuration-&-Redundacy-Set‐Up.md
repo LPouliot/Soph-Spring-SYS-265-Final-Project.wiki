@@ -8,4 +8,5 @@
    - The Gateway field will be changed to `172.16.1.2`
    - DNS servers will be configured to `172.16.1.12`
    - This box wont be domain joined so the search domain field can be left unchanged
+5. This box will be domain joined so the search domain field can be changed to `backrow.local`
 # dchp02 Redundancy Configuration
