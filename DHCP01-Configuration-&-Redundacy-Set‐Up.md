@@ -25,5 +25,4 @@ To start this configuration we'll need to install and initialize our DHCP servic
    - To streamline our setup we can add out ports used in our dhcp configs in this step, the command for adding these ports is `firewall-cmd --add-port=847/tcp --permanent --zone=public`
      - this command will be repeated with the 647 port number, this corresponds with the communication ports in our configs
  
-Now to configure our DHCP config file
- 1. 
+Now to configure our DHCP config file. We need to establish a failover peer and a pool that will house our IP ranges. 
