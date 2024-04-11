@@ -12,3 +12,18 @@
    - This box will be domain joined so the search domain field can be changed to `backrow.local`
 
 # dchp01 Redundancy Configuration
+
+Our goal is to create a redudnant dhcp that coperates with box dhcp01-row and dhcp02-row. This is reffered to as a failover configuration. The failover takes place when one box goes down, the IP's and leases will be picked up by the other box.
+
+To start this configuration we'll need to install and initialize our DHCP services.
+
+1. Utilizing our package manager `yum` we can install dhcp, `sudo yum install dhcp`
+2. I would recommend elevating privileges for these next steps `sudo -i`, We need to enable dhcp service on startup and reboot this command is `systemctl enable dhcpd`
+3. The commands for configuring our firewall for dhcp utilize `firewall-cmd`
+   - To add dhcp as a service to our firewall we use the command `firewall-cmd --add-service=dhcp --permanent`, the --permanent flag is important for keeping this service on our firewall
+   - Then we envoke the `firewall-cmd --reload` command to see the changes.
+   - To streamline our setup we can add out ports used in our dhcp configs in this step, the command for adding these ports is `firewall-cmd --add-port=847/tcp --permanent --zone=public`
+     - this command will be repeated with the 647 port number, this corresponds with the communication ports in our configs
+ 
+Now to configure our DHCP config file
+ 1. 
