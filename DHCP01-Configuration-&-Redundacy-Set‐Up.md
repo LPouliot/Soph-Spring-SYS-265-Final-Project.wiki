@@ -49,4 +49,19 @@ The mclt is the length of time for which a lease may be renewed by either failov
 
 The load balance max seconds allows the user to specify in seconds the cutoff where load balance is disabled.
 
-This config section is specific to our primary dhcp01 box.
+This config section is specific to our primary dhcp01 box. This next part of our config is gonna be the same for both boxes. It's gonna specify the fields we'd normally set in a dhcp config.
+
+```
+subnet 172.16.1.0 netmask 255.255.255.0 {
+        option routers 172.16.1.2;
+        option subnet-mask 255.255.255.0;
+        option domain-search "backrow.local";
+        option domain-name-servers 172.16.1.12, 172.16.1.13;
+        max-lease-time 12600;
+        default-lease-time 3600;
+        pool {
+              failover peer "failover-dhcp":
+              range 172.16.1.100 172.16.1.150;
+        }
+}
+```
