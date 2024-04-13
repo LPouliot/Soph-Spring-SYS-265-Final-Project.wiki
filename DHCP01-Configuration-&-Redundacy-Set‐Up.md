@@ -26,3 +26,21 @@ To start this configuration we'll need to install and initialize our DHCP servic
      - this command will be repeated with the 647 port number, this corresponds with the communication ports in our configs
  
 Now to configure our DHCP config file. We need to establish a failover peer and a pool that will house our IP ranges. 
+
+This config file is located at /etc/dhcp/dhcpd.conf 
+
+```
+failover peer “failover-dhcp” {
+  primary;
+  address 172.16.1.10:;
+  port 847;
+  peer address 172.16.1.11;
+  peer port 647;
+  max-response-delay 180;
+  mclt 1800;
+  split 128;
+  load balance max seconds 3;
+}
+```
+
+This first part of our primary config states the IP addresses of our box and which ports it'll be communicating with. It also defines the split which refers to 
