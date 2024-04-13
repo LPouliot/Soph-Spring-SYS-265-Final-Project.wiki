@@ -43,4 +43,10 @@ failover peer “failover-dhcp” {
 }
 ```
 
-This first part of our primary config states the IP addresses of our box and which ports it'll be communicating with. It also defines the split which refers to 
+This first part of our primary config states the IP addresses of our box and which ports it'll be communicating with. It also defines the split which refers to the split between the primary and secondary for the purposes of load balancing.
+
+The mclt is the length of time for which a lease may be renewed by either failover peer without contacting the other.
+
+The load balance max seconds allows the user to specify in seconds the cutoff where load balance is disabled.
+
+This config section is specific to our primary dhcp01 box.
