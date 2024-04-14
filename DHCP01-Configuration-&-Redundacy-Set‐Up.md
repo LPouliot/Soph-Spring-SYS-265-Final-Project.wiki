@@ -49,7 +49,7 @@ The mclt is the length of time for which a lease may be renewed by either failov
 
 The load balance max seconds allows the user to specify in seconds the cutoff where load balance is disabled.
 
-This config section is specific to our primary dhcp01 box. This next part of our config is gonna be the same for both boxes. It's gonna specify the fields we'd normally set in a dhcp config.
+This config section above is **specific to our primary dhcp01 box**. This next part of our config is gonna be the **same for both boxes**. It's gonna specify the fields we'd normally set in a dhcp config.
 
 ```
 subnet 172.16.1.0 netmask 255.255.255.0 {
@@ -65,4 +65,14 @@ subnet 172.16.1.0 netmask 255.255.255.0 {
         }
 }
 ```
+
+This section in the config defines the basic parameters of our DHCP service.
+
+1. Our subnet is assigned here and our subnet mask is set to /24
+2. Our domain search is set with `backrow.local`
+3. Our DNS servers are also defined here in this config
+4. The lease time settings are set here as well with `max-lease-time 12600` and `default-lease-time 3600`
+5. A pool section has to be defined to first trigger our failover process then identify the operating pool of IP addresses.
+
+After this is done you must use our `systemctl` commands to restart the dhcp and the failover should work properly with your configured `dhcp02` box.
 
