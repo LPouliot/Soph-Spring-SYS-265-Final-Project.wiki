@@ -24,7 +24,7 @@ To start this configuration we'll need to install and initialize our DHCP servic
    - To streamline our setup we can add out ports used in our dhcp configs in this step, the command for adding these ports is `firewall-cmd --add-port=847/tcp --permanent --zone=public`
      - this command will be repeated with the 647 port number, this corresponds with the communication ports in our configs
  
-Now to configure our DHCP config file. We have to define this box as our secondary peer and add the corresponding communication ports in the config.
+Now to configure our DHCP config file. We have to define this box as our secondary peer and add the corresponding communication ports in the config. The peer address is the address for our primary `dhcp01` box.
 
 This config file is located at /etc/dhcp/dhcpd.conf 
 
@@ -72,5 +72,14 @@ This section in the config defines the basic parameters of our DHCP service.
 4. The lease time settings are set here as well with `max-lease-time 12600` and `default-lease-time 3600`
 5. A pool section has to be defined to first trigger our failover process then identify the operating pool of IP addresses.
 
-After this is done you must use our `systemctl` commands to restart the dhcp and the failover should work properly. With the failure of one box the other one should pick up the leases and be able to renew and continue its service.
+After this is done you must use our `systemctl` commands to restart the `dhcp02` box and the failover should work properly. With the failure of one box the other one should pick up the leases and be able to renew and continue its service.
+
+Resources:
+
+https://linux.die.net/man/5/dhcpd.conf
+
+https://kb.isc.org/docs/aa-00502
+
+https://www.lisenet.com/2018/configure-dhcp-failover-with-dynamic-dns-on-centos-7/
+
 
