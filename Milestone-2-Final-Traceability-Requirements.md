@@ -18,6 +18,8 @@
 # RVTM 2.1
 This video demonstrates DHCP1 and 2 providing DHCP services to the LAN and are redundant to each other. 
 
+https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/24c9febf-8d15-4625-a80c-06cfc48dbbb6
+
 
 ***
 # RVTM 3.1
