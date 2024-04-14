@@ -243,4 +243,5 @@ Installation Command: `ansible-galaxy role install juliovp01.gitlab-centos`
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113316987/bca077bc-7438-41af-96a0-beb469011366)
 * Accessible via http://172.16.1.15
+* On util01-row, use the `sudo gitlab-rake "gitlab:password:reset"` command to reset the root password
 
