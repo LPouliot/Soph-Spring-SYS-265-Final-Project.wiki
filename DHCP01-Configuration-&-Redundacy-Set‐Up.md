@@ -76,3 +76,10 @@ This section in the config defines the basic parameters of our DHCP service.
 
 After this is done you must use our `systemctl` commands to restart the dhcp and the failover should work properly with your configured `dhcp02` box.
 
+Resources:
+
+https://linux.die.net/man/5/dhcpd.conf
+
+https://kb.isc.org/docs/aa-00502
+
+https://www.lisenet.com/2018/configure-dhcp-failover-with-dynamic-dns-on-centos-7/
