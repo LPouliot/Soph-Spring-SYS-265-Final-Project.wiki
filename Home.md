@@ -43,3 +43,8 @@ This page includes the RVTM table, hyperlinks to verification tests, and hyperli
 
 
 ![milestone2networkdiagram](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/112894794/aab33b25-175b-4d9f-8ef5-3ed67a3802f8)
+
+## Milestone 3
+
+[milestone3.txt](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/files/14972103/milestone3.txt)
+
