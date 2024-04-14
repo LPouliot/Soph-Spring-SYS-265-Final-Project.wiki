@@ -232,3 +232,12 @@ ansible linux -m ping -i inventory.txt
 ***
 ## Util Application Deployment
 
+Installing GitLab on util01-row using Ansible Galaxy playbook by juliovp01
+* https://github.com/juliovp01/gitlab-centos
+* https://galaxy.ansible.com/ui/standalone/roles/juliovp01/gitlab-centos/install/
+
+Installation Command: `ansible-galaxy role install juliovp01.gitlab-centos`
+
+`ansible-playbook -i inventory.txt gitlab.yml` was the command I ran after installing the ansible galaxy playbook. The yaml file I created to control this role installation can be found [here]() on our github. 
+
+
