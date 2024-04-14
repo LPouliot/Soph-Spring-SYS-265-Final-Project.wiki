@@ -82,7 +82,7 @@ sudo apt install ansible sshpass python3-paramiko
 
 ## Install OpenSSH on mgmt01, dc01, and dc02
 
-Run the following via PowerShell on dc01 and dc02
+Run the following via PowerShell on dc01 and dc02 (Windows Servers w/out GUI)
 ```
 Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0
 Start-Service sshd
