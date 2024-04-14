@@ -69,10 +69,10 @@ This part of Milestone 2 will walk through the configuration of our util01-row V
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/1f56b331-0fa0-4cda-b5b0-eb63c103537e)
 
 
+***
+## Ansible Deployment
 
-
-
-
+Check out mgmt02-row's configuration page to see the service we installed on [util01-row using ansible](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Mgmt02-Configuration#util-application-deployement)! 
 
 
 
