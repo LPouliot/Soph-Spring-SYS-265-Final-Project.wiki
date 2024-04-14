@@ -69,22 +69,6 @@ This part of Milestone 2 will walk through the configuration of our util01-row V
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/1f56b331-0fa0-4cda-b5b0-eb63c103537e)
 
 
-***
-
-## Ansible Stuff Is Here 
-
- Since I don't want to lose stuff 
-
-[deploy_apache_server Ansible Galaxy](https://galaxy.ansible.com/ui/standalone/roles/allanroque/deploy_apache_server/documentation/)
-
-[deploy_apache_server Github](https://github.com/allanroque/deploy_apache_server)
-
-### The idea:
-* This role provides a straightforward Apache web server installation, perfect for testing and demonstration purposes. It's designed for simplicity, enabling quick deployment of an Apache environment suited for development, demos, or educational use.
-
-* [More notes from previous lab](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/wiki/Lab%E2%80%9006#sys265-lab05--automation-with-ansible)
-
-* [.yml example](https://github.com/savannahc502/SavC-TechJournal-SYS255/blob/main/final_lemp_local_install.yml#L20)
 
 
 
