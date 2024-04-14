@@ -2,6 +2,8 @@ The Requirements Verification Traceability Matrix (RVTM) below is organized in c
 
 [Traceability Proof for Milestone 1](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Milestone-1-Tracebility-Reqiurements) > 1.1, 1.2, 5.1, 5.2
 
+[Traceability Proof for Milestone 2](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Milestone-2-Final-Traceability-Requirements) >
+
 ***
 
 | Requirement | Description | Test | 
