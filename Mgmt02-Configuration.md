@@ -185,3 +185,45 @@ ansible linux -m ping -i inventory.txt
 ```
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113316987/3b86eea3-78c3-455c-b36b-b1824b8a8cca)
+
+
+***
+## Passwordless Ansible for dhcp01 and dhcp02
+
+First, create the same deployer account for both boxes (these are CentOS7 VMs): 
+```
+adduser deployer
+passwd deployer
+usermod -aG adm deployer
+usermod -aG wheel deployer
+```
+
+On each dhcp machine, copy mgmt02's public key (run these commands from mgmt02):
+```
+ssh-copy-id -i ~/.ssh/id_rsa.pub username@hostname
+eval $(ssh-agent)
+ssh-add -t 14400
+```
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113316987/a8c5e046-7907-4240-b9bf-5bc3b9510e49)
+* Test passowrdless ssh from mgmt02-row as deployer to dhcp01-row and dhcp02-row
+
+Edit the [inventory file](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/blob/main/mgmt02-row/inventory.txt) to include dhcp01-row and dhcp02-row
+
+***
+## Final Ansible Connectivity Test for Milestone02
+
+Final test to make sure that util01-row, dc01-row, dc02-row, dhcp01-row, and dhcp02-row can all connect to the ansible controller at mgmt02-row. 
+
+For Windows Ping: 
+```
+ansible windows -i inventory.txt -m win_ping -u row-adm@backrow.local --ask-pass
+```
+
+For Linux Ping (with passwordless ssh configured): 
+```
+ansible linux -m ping -i inventory.txt
+```
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113316987/2f9b3c95-56c5-4305-b412-0f3d8403dd80)
+
