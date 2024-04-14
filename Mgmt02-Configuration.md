@@ -190,6 +190,8 @@ ansible linux -m ping -i inventory.txt
 ***
 ## Passwordless Ansible for dhcp01 and dhcp02
 
+This step was done a few days later as I waited for group members to finish up on [dhcp01-row](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/DHCP01-Configuration-&-Redundacy-Set%E2%80%90Up) and [dhcp02-row](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/DHCP02-Configuration-&-Redundacy-Set%E2%80%90Up) configurations. 
+
 First, create the same deployer account for both boxes (these are CentOS7 VMs): 
 ```
 adduser deployer
