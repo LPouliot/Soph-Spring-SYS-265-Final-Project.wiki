@@ -229,3 +229,5 @@ ansible linux -m ping -i inventory.txt
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113316987/2f9b3c95-56c5-4305-b412-0f3d8403dd80)
 
+***
+## Util Application Deployement
