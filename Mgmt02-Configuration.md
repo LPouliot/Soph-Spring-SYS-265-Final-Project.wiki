@@ -237,9 +237,10 @@ Installing GitLab on util01-row using Ansible Galaxy playbook by juliovp01
 * https://galaxy.ansible.com/ui/standalone/roles/juliovp01/gitlab-centos/install/
 
 Installation Command: `ansible-galaxy role install juliovp01.gitlab-centos`
-* Change the main.yml vars file with an append of: `gitlab_external_url: "https://gitlab.util"` and edit dc01-row records accordingly to point to util01-row 
-* Install extra memory on util01-row 
+* Install extra memory on util01-row!!!!
 
 `ansible-playbook -i inventory.txt gitlab.yml` was the command I ran after installing the ansible galaxy playbook. The yaml file I created to control this role installation can be found [here]() on our github. 
 
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113316987/bca077bc-7438-41af-96a0-beb469011366)
+* Accessible via http://172.16.1.15
 
