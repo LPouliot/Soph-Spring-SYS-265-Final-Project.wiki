@@ -1,8 +1,8 @@
 The Requirements Verification Traceability Matrix (RVTM) below is organized in chronological order of completion. However, for grading purposes, they are numbered according to our professor's requirements. 
 
-[Traceability Proof for Milestone 1](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Milestone-1-Tracebility-Reqiurements) > 1.1, 1.2, 5.1, 5.2
+[Traceability Proof for Milestone 1](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Milestone-1-Tracebility-Reqiurements) | RVTM 1.1, 1.2, 5.1, 5.2
 
-[Traceability Proof for Milestone 2](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Milestone-2-Final-Traceability-Requirements) > 2.1, 3.1, 4.1, 5.3, 12.1
+[Traceability Proof for Milestone 2](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Milestone-2-Final-Traceability-Requirements) | RVTM 2.1, 3.1, 4.1, 5.3, 12.1
 
 ***
 
