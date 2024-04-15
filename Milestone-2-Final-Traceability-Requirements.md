@@ -15,6 +15,7 @@ Show off the RVTM requirements met in the milestone, as demonstrated in the proo
 ***
 # Final Milestone 02 Submission Video 
 
+https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113316987/5867409f-f5bc-4184-a643-0dcc9a3e65b4
 
 
 ***
