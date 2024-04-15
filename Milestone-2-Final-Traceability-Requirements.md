@@ -22,7 +22,7 @@ Show off the RVTM requirements met in the milestone, as demonstrated in the proo
 # RVTM 5.3
 A video demonstrating the DCHP01 Linux VM connected to the row.local domain
 
-https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/700b7ed7-e50c-4b0a-9c11-2f991ecd7ff3
+
 
 # RVTM 2.1
 This video demonstrates DHCP1 and 2 providing DHCP services to the LAN and are redundant to each other. 
