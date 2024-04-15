@@ -44,7 +44,7 @@ https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/c
 
 ***
 # RVTM 11.1
-A demonstration displaying Ansible installing an apt-package
+A demonstration displaying Ansible installing an yum-package
 
 https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/d65aa9d1-38f2-4aea-b789-46be18e47e67
 
