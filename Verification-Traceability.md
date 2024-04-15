@@ -13,13 +13,13 @@ The Requirements Verification Traceability Matrix (RVTM) below is organized in c
 | Num.2 | [DHCP1](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/DHCP01-Configuration-&-Redundacy-Set%E2%80%90Up) and [DHCP2](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/DHCP02-Configuration-&-Redundacy-Set%E2%80%90Up) should provide DHCP services to your LAN. They should also be-redundant. Turn off DHCP1 or 2 and ipconfig/release and /renew from W1. | [2.1](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Milestone-2-Final-Traceability-Requirements#rvtm-21) |
 | Num.3 | [MGMT2](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Mgmt02-Configuration) will be an Ansible controller system that can control your entire domain, with the exception of Windows workstations and the firewall. You should be able to run interactive commands against all these systems. | [3.1](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Milestone-2-Final-Traceability-Requirements#rvtm-31) | 
 | Num.4 | [Util](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Util01-Configuration) will be a system that you can provision with a new application via MGMT2 and Ansible. It can also be used to assist in meeting other requirements. Deploy an application that has not been covered in class to util, using an Ansible playbook. | [4.1](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Milestone-2-Final-Traceability-Requirements#rvtm-41) | 
+| Num.12 | Use Ansible to install a yum package. | [12.1](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Milestone-2-Final-Traceability-Requirements#rvtm-111) |
 | Num.6 | Create an AD security group called linux-admins. Members of this group should be able to sudo to root on one of your Linux systems (this has some implied sub requirements). |  |
 | Num.7 | Install docker and a wiki/application of your choice on docker. (NOT WORDPRESS!) |  |
 | Num.8 | Create a Domain Group Policy that allows W1 + W2 to remote desktop between one another. |  |
 | Num.9 | Create a Domain Group Policy that applies corporate wallpaper to W1 + W2 + MGMT1. |  |
 | Num.10 | Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share. |  |
 | Num.11 | Use Ansible to install an apt-package. | |
-| Num.12 | Use Ansible to install a yum package. | [12.1](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Milestone-2-Final-Traceability-Requirements#rvtm-111) |
 | Num.13 | Use Ansible to add a new Linux local user can be an SSH user or one with a password. |  |
 | Num.14 | Use Ansible to add a new Windows domain user. |  |
 
