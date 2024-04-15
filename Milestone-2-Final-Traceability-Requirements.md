@@ -20,7 +20,7 @@ Show off the RVTM requirements met in the milestone, as demonstrated in the proo
 
 ***
 # RVTM 5.3
-A video demonstrating the DCHP01 Linux VM connected to the row.local domain
+A video demonstrating the util01-row Linux VM connected to the row.local domain
 
 
 
