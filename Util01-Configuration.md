@@ -70,6 +70,21 @@ This part of Milestone 2 will walk through the configuration of our util01-row V
 
 
 ***
+## Domain Joining
+
+```
+sudo yum install realmd 
+realm discover backrow.local
+```
+
+Install all the required packets listed in this output. In my use case, run the following:
+```
+sudo yum update
+sudo yum install sssd sssd-tools libnss-sss libpam-sss adcli samba-common-bin oddjob oddjob-mkhomedir packagekit
+sudo realm join backrow.local
+```
+
+***
 ## Ansible Deployment
 
 Check out mgmt02-row's configuration page to see the service we installed on [util01-row using ansible](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Mgmt02-Configuration#util-application-deployment)! 
