@@ -16,7 +16,12 @@ Show off the RVTM requirements met in the milestone, as demonstrated in the proo
 # Final Milestone 02 Submission Video 
 Final submission videos are split up into several parts for this section due to GitHub video size limitations
 
+https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113316987/0f11c17c-1702-4ed4-948d-63d95d62076e
+
 https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113316987/5867409f-f5bc-4184-a643-0dcc9a3e65b4
+
+https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113316987/9379b8ae-0881-4be8-865a-4d174cf977de
+
 
 
 ***
