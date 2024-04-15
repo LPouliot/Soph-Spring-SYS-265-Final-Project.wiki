@@ -80,8 +80,9 @@ realm discover backrow.local
 Install all the required packets listed in this output. In my use case, run the following:
 ```
 sudo yum update
+sudo yum install epel-release
 sudo yum install sssd sssd-tools libnss-sss libpam-sss adcli samba-common-bin oddjob oddjob-mkhomedir packagekit
-sudo realm join backrow.local
+realm join --user=your-domain-admin-username@yourdomain.local yourdomain.local
 ```
 
 ***
