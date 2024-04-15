@@ -1,13 +1,17 @@
 # Milestone 02 Final Traceability Requirements
 
 ## Expectations:
-
-* 
+Show off the RVTM requirements met in the milestone, as demonstrated in the proofs below, and show off documentation in final submission video
 
 ## Deligations:
 
-* 
-
+* Diego: Network Diagram
+* Diego: Redundant DHCP (2.1)
+* Lily: Util Domain joined and configured (Configuring for 4.1)
+* Savannah: MGMT Ansible Stuff (3.1) (4.1)
+* Savannah: Yum Package (11.1)
+* Lily: DCHP01 Linux VM connected to the row.local domain (5.3)
+* Lily: RVTM Table, Boards, Issues 
 
 ***
 # Final Milestone 02 Submission Video 
