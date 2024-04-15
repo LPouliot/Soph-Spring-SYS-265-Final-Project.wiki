@@ -39,7 +39,7 @@ A video showing Util running an Ansible playbook application that has not been c
 https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/c124abac-6fec-4738-9df3-8e09a242b57f
 
 ***
-# RVTM 12.1
+# RVTM 11.1
 A demonstration displaying Ansible installing an apt-package
 
 https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/d65aa9d1-38f2-4aea-b789-46be18e47e67
