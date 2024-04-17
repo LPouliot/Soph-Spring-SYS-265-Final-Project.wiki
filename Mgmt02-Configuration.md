@@ -257,3 +257,4 @@ We create a [windows_new_user.yaml](https://github.com/LPouliot/Soph-Spring-SYS-
 * `ansible-playbook -i inventory.txt windows_new_user.yaml -u row-adm@backrow.local --ask-pass`
 * Make sure the spceified OU exists before running the playbook 
 
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113316987/be49db6b-64ec-41d2-93f8-13978b007718)
