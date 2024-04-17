@@ -36,7 +36,12 @@ The hostname of the VM needs to be manually changed. Right now it says it's ubun
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/9204de4d-e651-4659-adc9-ae3b50c3d103)
 
 
-To add a sudo user, adduser will be used instead of useradd. This allows a home directory to be established.
+To add a sudo user, `adduser` will be used instead of useradd. This allows a home directory to be established:
+* `sudo adduser row`
+* To check what groups the user are in, `id row`
+* For administrator, add the user into the adm group using, `sudo usermod -aG adm row`
+* For Sudo, add the user into the sudo group using, `sudo usermod -aG sudo row`
 
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/24b26284-78bb-4ec1-8645-d213832fbc56)
 
 
