@@ -26,6 +26,17 @@ Steps to add IP address, default gateway, and DNS server:
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/b2d7ddc2-66b5-4051-81f7-ba14f5225c27)
 
+To make sure that the netplan is applied correctly and there are no errors:
+* `sudo netplan apply`
+
+The hostname of the VM needs to be manually changed. Right now it says it's ubuntu, change that to docker01-row 
+* `sudo vi /etc/hostname
+* Delete ubuntu and add docker01-row
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/9204de4d-e651-4659-adc9-ae3b50c3d103)
+
+
+To add a sudo user, adduser will be used instead of useradd. This allows a home directory to be established.
 
 
 
