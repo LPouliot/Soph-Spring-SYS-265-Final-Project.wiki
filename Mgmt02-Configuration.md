@@ -254,3 +254,6 @@ However, this module is deprecated as of 3.0.0 and the Ansible documentation rec
 
 We create a [windows_new_user.yaml](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/blob/main/mgmt02-row/windows_new_user.yaml) playbook using the microsoft.ad.user module and tested it against dc01-row using the mgmt02-row Ansible controller. 
 * In our case, we had to install the microsoft.ad module. I made an [install_microsoftad.yaml](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/blob/main/mgmt02-row/install_microsoftad.yaml) script for this. 
+* `ansible-playbook -i inventory.txt windows_new_user.yaml -u row-adm@backrow.local --ask-pass`
+* Make sure the spceified OU exists before running the playbook 
+
