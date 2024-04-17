@@ -1,6 +1,7 @@
 Distributed File Sharing increases reliability, redundancy, and flexibility when it comes to sharing files across a network. We will be testing Windows OS DFS file services using two Server Core 2019 VMs managed by the existing mgmt01-row and joined to the existing backrow.local domain.
 
 ***
+# Networking
 Network adapter and snapshot reminder
 * `sconfig` from command prompt, make updates manual
 
@@ -12,8 +13,30 @@ Using `sconfig`, change the IP address, netmask (255.255.255.0), gateway (172.16
 * Joining the domain in this case should automatically add the corresponding forward and reverse lookup zones to the DNS server (accessible through mgmt01-row's server manager). Double check this.
 
 Also a good idea to add a local administrator too each dfs server using `sconfig`
-* n`et user row-loc password /add` can be used from the CLI to create a new user with a password.
+* `net user row-loc password /add` can be used from the CLI to create a new user with a password.
 * Note that this poses a security risk since the password will be in plain text in the command history, so it is a good idea to change the password afterwards.
 
 After testing connectivity and DNS name resolution, add both servers to the Server Manager in mgmt01-row: 
 * Server Manager > All Servers > Manage > Add Servers
+
+***
+# File Server Role
+Install the file server role on both dfs01-row and dfs02-row
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113316987/156a284c-f7e3-4402-bcfb-aec0623ae018)
+
+Now, using Server Manager on mgmt01-row, make sure you can enter computer management on dfs01-row to complete requirements for file sharing.
+
+***
+# Install DFS
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113316987/9827a0a0-67ad-4e52-a04e-6a0de753c59c)
+* Install DFS Management Tools feature as a Remote Server Admin tool for file services on MGMT01.
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113316987/fc8b0983-4f6a-48fe-83d4-f520aebafd2e)
+* Add the two server roles DFS Namespace and DFS Replication for file and storage services on MGMT01.
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113316987/63122d13-c9c9-462f-aae8-92096bef6a3c)
+* Add DFS Replication server role to both DFS1 and DFS2.
+
+Now, make sure you can open the DFS Management Console under file & storage services on MGMT01.
