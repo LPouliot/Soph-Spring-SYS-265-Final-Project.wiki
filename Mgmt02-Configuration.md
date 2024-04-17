@@ -245,3 +245,7 @@ Installation Command: `ansible-galaxy role install juliovp01.gitlab-centos`
 * Accessible via http://172.16.1.15
 * On util01-row, use the `sudo gitlab-rake "gitlab:password:reset"` command to reset the root password
 
+
+***
+# Use Ansible to Add a New Windows Domain User
+Ansible has a module to manage Windows Active Directory and Users called [community.windows.win_domain_user](https://docs.ansible.com/ansible/latest/collections/community/windows/win_domain_user_module.html)
