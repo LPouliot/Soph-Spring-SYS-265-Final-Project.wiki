@@ -1,0 +1,18 @@
+# Milestone 03 Final Traceability Requirements
+
+## Expectations
+* Incorporating the following [GitHub features](https://github.com/features#features-project-management): [Wiki](https://docs.github.com/en/communities/documenting-your-project-with-wikis), [Issues](https://docs.github.com/en/issues), [Labels](https://docs.github.com/en/issues/using-labels-and-milestones-to-track-work/managing-labels), [Milestones](https://docs.github.com/en/issues/using-labels-and-milestones-to-track-work/about-milestones) and [Boards](https://docs.github.com/en/issues/planning-and-tracking-with-projects/customizing-views-in-your-project/customizing-the-board-layout)
+* Docker service is deployed
+* DFS based profiles
+* Ansible Services
+* Ansible Users
+* Group Policy completed
+* Final Documentation Complete
+
+## Delegations 
+
+***
+# Final Milestone 03 Submission Video
+
+***
+# RVTM 14.1
