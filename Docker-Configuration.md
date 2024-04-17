@@ -17,7 +17,6 @@ First, login using the default credientals provided. For this VM, it would be:
 * user - champuser
 * pass - Ch@mpl@1n!22
 
-
 Steps to add IP address, default gateway, and DNS server:
 * Change directory to `/etc/netplan`
 * Edit the file `00-installer-config.yaml` using vi or nano (sudo must be included)
@@ -43,5 +42,28 @@ To add a sudo user, `adduser` will be used instead of useradd. This allows a hom
 * For Sudo, add the user into the sudo group using, `sudo usermod -aG sudo row`
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/24b26284-78bb-4ec1-8645-d213832fbc56)
+
+Enter the new row account and update cloud.cfg to save the new hostname:
+* `su - row`
+* `sudo vi /etc/cloud/cloud.cfg`
+* Set prserve_hostname to true
+* Save the file with `:wq`
+* reboot the system using `sudo reboot`
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/097b2e90-834a-42c0-82cd-4a363bffd5c5)
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/b732f2a0-3878-46e8-9415-d12440304fde)
+
+Add ocker01 VM to the DNS Manager in Mgmt01 VM. 
+* Both forward and reverse lookup zones for DC01 or DC02 
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/76f268fd-2e60-4e6e-a4af-d791bf522d1e)
+
+
+
+
+
+
+
 
 
