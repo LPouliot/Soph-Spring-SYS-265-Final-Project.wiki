@@ -17,8 +17,8 @@ Our goal was to build a medium-sized enterprise from scratch using VMs that were
 | wks01-row | 172.16.1.100 | Windows 10 | [Workstation 01 Configuration](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Firewall-Configuration-Documenation#workstation-01-configurations) |
 | wks02-row | 172.16.1.101 | Windows 10 | [Workstation 02 Configuration](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Firewall-Configuration-Documenation#workstation-02-configurations) |
 | mgmt02-row | 172.16.1.60 | Unbuntu Ansible/Network Manager | [mgmt02-row configuration as an Ansible Controller](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Mgmt02-Configuration) |
-| dfs01-row | 172.16.1.80| Windows Server 2019/Distributed File System |  |
-| dfs02-row | 172.16.1.81 | Windows Server 2019/Distributed File System  | |
+| dfs01-row | 172.16.1.80| Windows Server 2019/Distributed File System | [[dfs01 Configurations]] |
+| dfs02-row | 172.16.1.81 | Windows Server 2019/Distributed File System  | [[dfs02 Configurations]] |
 | util01-row | 172.16.1.15  | CentOS 7 | [Util01-row Configuration](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Util01-Configuration) |
 
 ***
