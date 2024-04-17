@@ -250,7 +250,7 @@ Installation Command: `ansible-galaxy role install juliovp01.gitlab-centos`
 # Use Ansible to Add a New Windows Domain User
 Ansible has a module to manage Windows domain users called [community.windows.win_domain_user](https://docs.ansible.com/ansible/latest/collections/community/windows/win_domain_user_module.html), which is a part of the larger [community.windows collective](https://galaxy.ansible.com/ui/repo/published/community/windows/?extIdCarryOver=true&sc_cid=701f2000001OH7YAAW) that publishes community plugins supported by Ansible community to help the management of Windows hosts. 
 
-However, this module is deprecated as of 3.0.0 and the Ansible documentation recommends the [microsoft.ad.user module](https://docs.ansible.com/ansible/latest/collections/microsoft/ad/user_module.html#ansible-collections-microsoft-ad-user-module) instead for active directory management. 
+However, this module is depreciated as of 3.0.0 and the Ansible documentation recommends the [microsoft.ad.user module](https://docs.ansible.com/ansible/latest/collections/microsoft/ad/user_module.html#ansible-collections-microsoft-ad-user-module) instead for active directory management. 
 
 We create a [windows_new_user.yaml](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/blob/main/mgmt02-row/windows_new_user.yaml) playbook using the microsoft.ad.user module and tested it against dc01-row using the mgmt02-row Ansible controller. 
 * In our case, we had to install the microsoft.ad module. I made an [install_microsoftad.yaml](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/blob/main/mgmt02-row/install_microsoftad.yaml) script for this. 
