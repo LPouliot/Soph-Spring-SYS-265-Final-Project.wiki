@@ -1,2 +1,31 @@
 # Milestone 3
 
+Docker01 is an Ubuntu VM that will connect to the row.local domain and will be hosting and deploying containerization with Docker. This guide will follow VM set up through Ubuntu, installation of docker, and containerization with a service following an example
+
+VM Information: 
+* Ubuntu
+* IP 172.16.1.5/24
+* Hostname docker01-row
+* Gateway 172.16.1.2
+* DNS 172.16.1.12
+* Host backrow.local
+
+***
+## Docker01 Configuration 
+
+First, login using the default credientals provided. For this VM, it would be:
+* user - champuser
+* pass - Ch@mpl@1n!22
+
+
+Steps to add IP address, default gateway, and DNS server:
+* Change directory to `/etc/netplan`
+* Edit the file `00-installer-config.yaml` using vi or nano (sudo must be included)
+* Include the following
+  * Note: DHCP is a Client/Server protocol which allows network hosts to automatically receive an IP address allocation from a DHCP Server. We want to make our own so set it as false
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/b2d7ddc2-66b5-4051-81f7-ba14f5225c27)
+
+
+
+
