@@ -36,6 +36,11 @@ Now, using Server Manager on mgmt01-row, make sure you can enter computer manage
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113316987/fc8b0983-4f6a-48fe-83d4-f520aebafd2e)
 * Add the two server roles DFS Namespace and DFS Replication for file and storage services on MGMT01.
 
+For the next steps in utilizing our DFS we'll need to install Group Policy Management Features. This can be done speratley or installed when installing our DFS Manager on MGMNT01.
+
+<img width="353" alt="image" src="https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/112894794/cf30928c-db2a-4739-acee-961a6a1b22c1">
+
+
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113316987/63122d13-c9c9-462f-aae8-92096bef6a3c)
 * Add DFS Replication server role to both DFS1 and DFS2.
 
