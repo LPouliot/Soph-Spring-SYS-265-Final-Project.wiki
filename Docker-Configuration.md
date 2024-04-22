@@ -59,6 +59,21 @@ Add ocker01 VM to the DNS Manager in Mgmt01 VM.
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/76f268fd-2e60-4e6e-a4af-d791bf522d1e)
 
+***
+
+## Installing Docker
+
+Update your existing list of packages
+* `sudo-apt update`
+
+Install a few prerequisite packages that let apt use packages over HTTPS
+* `sudo apt install apt-transport-https ca-certificates curl software-properties-common`
+
+Add the GPG key for the official Docker repository to your system
+* `curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -`
+
+
+
 
 
 
