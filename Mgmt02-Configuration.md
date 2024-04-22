@@ -302,7 +302,10 @@ New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C:\Wind
 ```
 * Remember, run `powershell` to open up a PowerShell prompt within the CMD page
 
-Open port 22/tcp on the firewall
+Open port 22/tcp on the firewall:
+```
+New-NetFirewallRule -DisplayName "Allow SSH" -Direction Inbound -Protocol TCP -LocalPort 22 -Action Allow
+```
 
 Add the key for mgmt02-row to dfs01 and dfs02 by running these on mgmt02-row:
 ```
