@@ -64,11 +64,14 @@ We need to then name the DFS namespace and edit permissions to allow of users to
 
 
 
+Creating a new folder in our Namespace will open a pop-up
 
 
 <img width="662" alt="image" src="https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/112894794/4943a84c-7620-4840-b3a6-4384ce82c86a">
 
 
+
+Adding our df01 and dfs02 to the DFS Namespace we just created. This will prompt a replication group. This is necessary for our file share.
 
 
 
