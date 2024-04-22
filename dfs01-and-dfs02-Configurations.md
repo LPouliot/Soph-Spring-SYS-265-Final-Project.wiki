@@ -43,7 +43,7 @@ Now, make sure you can open the DFS Management Console under file & storage serv
 
 ***
 
-# Creating DFS Namespace
+# Creating DFS Namespace & Folders
 
 We need to establish a DFS Namespace on our `mgmnt01-row` box. This box will be our namespace server.
 
