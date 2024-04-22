@@ -239,7 +239,7 @@ Installing GitLab on util01-row using Ansible Galaxy playbook by juliovp01
 Installation Command: `ansible-galaxy role install juliovp01.gitlab-centos`
 * Install extra memory on util01-row!!!!
 
-`ansible-playbook -i inventory.txt gitlab.yml` was the command I ran after installing the ansible galaxy playbook. The yaml file I created to control this role installation can be found [here]() on our github. 
+`ansible-playbook -i inventory.txt gitlab.yml` was the command I ran after installing the ansible galaxy playbook. The yaml file I created to control this role installation can be found [here](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/blob/main/mgmt02-row/gitlab.yml) on our github. 
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113316987/bca077bc-7438-41af-96a0-beb469011366)
 * Accessible via http://172.16.1.15
@@ -259,5 +259,29 @@ We create a [windows_new_user.yaml](https://github.com/LPouliot/Soph-Spring-SYS-
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113316987/be49db6b-64ec-41d2-93f8-13978b007718)
 
+## Ansible Vault 
+
+For production scripts, it is best practice to encrypt sensitive values like domain usernames and passwords. This can be done using Ansible Vault. One would create a vault file (vault.yml for example) and store the encrypted password there, like such: 
+```
+domain_password: "your_password"
+```
+
+Then, use the `ansible-vault` command to encrypt the file. This command will prompt for an encryption password you will have to remember:
+```
+ansible-vault encrypt vault.yml
+```
+
 ***
 # Use Ansible to Add a New Linux Local User
+
+The ansible script I wrote that adds a new local user to a Linux host can be found on our GitHub at [linux_new_localuser.yaml](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/blob/main/mgmt02-row/linux_new_localuser.yaml)
+
+This script will deploy a new user, then check that the user was made while adding a home directory. After installing the script with `wget`: 
+```
+eval $(ssh-agent)
+ssh-add -t 14400
+ansible-playbook -i inventory.txt linux_new_localuser.yaml
+```
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113316987/329b4ee5-63d8-4e11-a232-ea827b71d725)
+
