@@ -45,3 +45,14 @@ Now, make sure you can open the DFS Management Console under file & storage serv
 
 # Creating DFS Namespace
 
+We need to establish a DFS Namespace on our `mgmnt01-row` box. This box will be our namespace server.
+
+First we need to access our DFS Management from Server Manager. This should be accesible through the tools dropdown.
+
+On the right hand side there should be some option one being `New Namespace`. Clicking this will start a Installation Wizard for a new namespace
+
+We need to then name the DFS namespace and edit permissions to allow of users to read & write. Our options for this dfs share are going to be domain-based and our local path is the default one `C:\DFSRoots\dfshare`
+
+
+
+
