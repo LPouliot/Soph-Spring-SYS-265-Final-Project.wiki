@@ -73,6 +73,13 @@ Creating a new folder in our Namespace will open a pop-up
 
 Adding our df01 and dfs02 to the DFS Namespace we just created. This will prompt a replication group. This is necessary for our file share.
 
+<img width="492" alt="image" src="https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/112894794/81f187e2-9f4e-43f2-899e-a2fae0eccf66">
+
+Follow the rest of the installation wizard and when you reach the topology secection make sure its set to Full mesh
+
+You should complete this installation with all green checkmarks.
+
+
 
 
 
