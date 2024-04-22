@@ -49,7 +49,10 @@ We need to establish a DFS Namespace on our `mgmnt01-row` box. This box will be 
 
 First we need to access our DFS Management from Server Manager. This should be accesible through the tools dropdown.
 
-On the right hand side there should be some option one being `New Namespace`. Clicking this will start a Installation Wizard for a new namespace
+On the right hand side there should be some option one being `New Namespace`. Clicking this will start a Installation Wizard for a new namespace.
+
+<img width="390" alt="image" src="https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/112894794/b5131c75-7590-4b09-b971-5210ed9c8ac7">
+
 
 We need to then name the DFS namespace and edit permissions to allow of users to read & write. Our options for this dfs share are going to be domain-based and our local path is the default one `C:\DFSRoots\dfshare`
 
