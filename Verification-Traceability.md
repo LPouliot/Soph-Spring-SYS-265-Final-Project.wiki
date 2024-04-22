@@ -4,7 +4,7 @@ The Requirements Verification Traceability Matrix (RVTM) below is numbered accor
 
 [Traceability Proof for Milestone 2](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Milestone-2-Final-Traceability-Requirements) | RVTM 2.1, 3.1, 4.1, 5.3, 12.1
 
-[Traceability Proof for Milestone 3](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Milestone-3-Final-Traceability-Requirements) | RVTM 14.1
+[Traceability Proof for Milestone 3](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Milestone-3-Final-Traceability-Requirements) | RVTM 13.1, 14.1
 
 ***
 
