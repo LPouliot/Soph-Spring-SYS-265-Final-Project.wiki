@@ -289,3 +289,30 @@ ansible-playbook -i inventory.txt linux_new_localuser.yaml
 # Final Ansible Connectivity Test for Milestone03
 
 Final boxes that need to be managed by mgmt02-row as an Ansible controller are dfs01-row, df02-row, and docker01-row. 
+
+## Install OpenSSH on dfs01 and dfs02
+
+Run the following via PowerShell on dfs01 and dfs02 (Windows Servers w/out GUI)
+```
+Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0
+Start-Service sshd
+Set-Service -Name sshd -StartupType 'Automatic'
+Set-ItemProperty "HKLM:\Software\Microsoft\Powershell\1\ShellIds" -Name ConsolePrompting -Value $true
+New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force
+```
+* Remember, run `powershell` to open up a PowerShell prompt within the CMD page
+
+Open port 22/tcp on the firewall
+
+Set PowerShell to the default Shell: 
+```
+Set-ItemProperty "HKLM:\Software\Microsoft\Powershell\1\ShellIds" -Name ConsolePrompting -Value $true
+New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force
+```
+
+Add the key for mgmt02-row to dfs01 and dfs02 by running these on mgmt02-row:
+```
+ssh-copy-id -i ~/.ssh/id_rsa.pub username@hostname
+eval $(ssh-agent)
+ssh-add -t 14400
+```
