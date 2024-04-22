@@ -40,3 +40,8 @@ Now, using Server Manager on mgmt01-row, make sure you can enter computer manage
 * Add DFS Replication server role to both DFS1 and DFS2.
 
 Now, make sure you can open the DFS Management Console under file & storage services on MGMT01.
+
+***
+
+# Creating DFS Namespace
+
