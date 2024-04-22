@@ -59,3 +59,12 @@ We need to then name the DFS namespace and edit permissions to allow of users to
 
 
 
+
+<img width="662" alt="image" src="https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/112894794/4943a84c-7620-4840-b3a6-4384ce82c86a">
+
+
+
+
+
+
+
