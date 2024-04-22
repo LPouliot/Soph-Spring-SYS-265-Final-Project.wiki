@@ -285,3 +285,7 @@ ansible-playbook -i inventory.txt linux_new_localuser.yaml
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113316987/329b4ee5-63d8-4e11-a232-ea827b71d725)
 
+***
+# Final Ansible Connectivity Test for Milestone03
+
+Final boxes that need to be managed by mgmt02-row as an Ansible controller are dfs01-row, df02-row, and docker01-row. 
