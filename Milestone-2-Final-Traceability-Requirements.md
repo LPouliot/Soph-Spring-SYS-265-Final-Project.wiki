@@ -39,7 +39,7 @@ https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/2
 
 ***
 # RVTM 3.1
-Demonstration of MGMT2 controlling the row-domain through interactive commands as the main Ansible controller system. 
+Demonstration of MGMT2 controlling the row-domain thus far (dhcp01-row, dhcp02-row, dc01-row, dc02-row, mgmt01-row, util01-row). 
 
 https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/452d9b17-f3ac-4818-b33a-6763a4c19cbf
 
