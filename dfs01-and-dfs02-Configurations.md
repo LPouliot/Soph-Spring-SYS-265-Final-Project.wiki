@@ -40,6 +40,7 @@ For the next steps in utilizing our DFS we'll need to install Group Policy Manag
 
 <img width="353" alt="image" src="https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/112894794/cf30928c-db2a-4739-acee-961a6a1b22c1">
 
+Then we move back to our DFS boxes on Server Manager
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113316987/63122d13-c9c9-462f-aae8-92096bef6a3c)
 * Add DFS Replication server role to both DFS1 and DFS2.
