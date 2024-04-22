@@ -72,6 +72,11 @@ Install a few prerequisite packages that let apt use packages over HTTPS
 Add the GPG key for the official Docker repository to your system
 * `curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -`
 
+Add the Docker repository to APT sources. This will also update our package database with the Docker packages from the newly added repo
+* `sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu focal stable"`
+
+Make sure you are about to install from the Docker repo instead of the default Ubuntu repo. You should notice that docker-ce is not installed, but the candidate for installation is from the Docker repository for Ubuntu 20.04 (focal)
+* `apt-cache policy docker-ce`
 
 
 
