@@ -304,12 +304,6 @@ New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C:\Wind
 
 Open port 22/tcp on the firewall
 
-Set PowerShell to the default Shell: 
-```
-Set-ItemProperty "HKLM:\Software\Microsoft\Powershell\1\ShellIds" -Name ConsolePrompting -Value $true
-New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force
-```
-
 Add the key for mgmt02-row to dfs01 and dfs02 by running these on mgmt02-row:
 ```
 ssh-copy-id -i ~/.ssh/id_rsa.pub username@hostname
