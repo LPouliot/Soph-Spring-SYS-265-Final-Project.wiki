@@ -307,6 +307,18 @@ Open port 22/tcp on the firewall:
 New-NetFirewallRule -DisplayName "Allow SSH" -Direction Inbound -Protocol TCP -LocalPort 22 -Action Allow
 ```
 
+## PasswordLess Login on docker01-row 
+Create a "deployer" user on each Linux box with the same password. 
+```
+adduser deployer
+passwd deployer
+usermod -aG adm deployer
+usermod -aG sudo deployer
+```
+* May have to run `usermod -aG wheel deployer` depending on CentOS7 vs. Ubuntu
+* Check that the deployer account on each Linux box you want to add to your ansible environment has this account with the same password that can elevate to root
+
+Create the file [/etc/sudoers.d/sys265](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/blob/main/mgmt02-row/sys265) and add the line `deployer ALL=(ALL) NOPASSWD: ALL`
 
 Add the key for mgmt02-row to docker01 by running these on mgmt02-row:
 ```
