@@ -15,11 +15,21 @@
 # Final Milestone 03 Submission Video
 
 ***
+# RVTM 3.2 and 11.1
+[MGMT2](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Mgmt02-Configuration) will be an Ansible controller system that can control your entire domain, with the exception of Windows workstations and the firewall. Here I demonstrate Ansible control over dfs01-row, dfs02-row, and docker01-row. 
+
+This RVTM also satisfies RVTM 11, which is using Ansible to install and `apt` package. 
+
+https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113316987/af3493b9-31b3-44d3-896b-fc3a0dfb3289
+
+
 # RVTM 13.1
+Use Ansible to [add a new Linux local user](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Mgmt02-Configuration#use-ansible-to-add-a-new-linux-local-user) that can be an SSH user or one with a password.
 
 https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113316987/c9974894-3348-42c8-99d2-3b01eee5a2d8
 
 # RVTM 14.1
+Use Ansible to [add a new Windows domain user](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Mgmt02-Configuration#use-ansible-to-add-a-new-windows-domain-user).
 
 https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113316987/3acc1b25-9c37-4e7d-8426-d8f6b495b1da
 
