@@ -22,7 +22,7 @@ The Requirements Verification Traceability Matrix (RVTM) below is numbered accor
 | Num.10 | Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share. |  |
 | Num.11 | Use Ansible to install an apt-package. | |
 | Num.12 | Use Ansible to install a yum package. | [12.1](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Milestone-2-Final-Traceability-Requirements#rvtm-121) |
-| Num.13 | Use Ansible to add a new Linux local user can be an SSH user or one with a password. | [13.1](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Milestone-3-Final-Traceability-Requirements#rvtm-131) |
-| Num.14 | Use Ansible to add a new Windows domain user. | [14.1](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Milestone-3-Final-Traceability-Requirements#rvtm-141) |
+| Num.13 | Use Ansible to [add a new Linux local user](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Mgmt02-Configuration#use-ansible-to-add-a-new-linux-local-user) that can be an SSH user or one with a password. | [13.1](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Milestone-3-Final-Traceability-Requirements#rvtm-131) |
+| Num.14 | Use Ansible to [add a new Windows domain user](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Mgmt02-Configuration#use-ansible-to-add-a-new-windows-domain-user). | [14.1](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Milestone-3-Final-Traceability-Requirements#rvtm-141) |
 
 
