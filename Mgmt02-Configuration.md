@@ -326,3 +326,23 @@ ssh-copy-id -i ~/.ssh/id_rsa.pub username@hostname
 eval $(ssh-agent)
 ssh-add -t 14400
 ```
+
+Edit the [inventory file](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/blob/main/mgmt02-row/inventory.txt) to include new windows and linux machines. 
+
+## Testing Connection
+
+For Windows Ping: 
+```
+ansible windows -i inventory.txt -m win_ping -u row-adm@backrow.local --ask-pass
+```
+
+For Linux Ping (with passwordless ssh configured): 
+```
+ansible linux -m ping -i inventory.txt
+```
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113316987/e5a44d28-b151-436c-a40a-d7ca934a2c22)
+
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113316987/94c3a7e4-dac5-4c39-a398-f7cd1cf35ead)
+
