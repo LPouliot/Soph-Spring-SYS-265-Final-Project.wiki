@@ -22,6 +22,10 @@ This RVTM also satisfies RVTM 11, which is using Ansible to install and `apt` pa
 
 https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113316987/af3493b9-31b3-44d3-896b-fc3a0dfb3289
 
+# RVTM 5.4
+All Windows machines and one Linux VM must be joined to the backrow.local domain. This video shows the df01-row and dfs02-row outputs for the `ipconfig` command, and shows the active directory listing of all of the needed machines. 
+
+https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113316987/dc595412-dd78-4622-8f03-d2f1ef7659a5
 
 # RVTM 13.1
 Use Ansible to [add a new Linux local user](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Mgmt02-Configuration#use-ansible-to-add-a-new-linux-local-user) that can be an SSH user or one with a password.
