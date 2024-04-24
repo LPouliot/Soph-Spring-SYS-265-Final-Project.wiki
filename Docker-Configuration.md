@@ -137,7 +137,7 @@ Create a directory first, then navigate over to it
 * `cd docker-project`
 
 Create a docker-compose.yml file and enter the following. Make sure to save the file with ctrlX. This configuration ensures that the Nginx container runs on port 80.
-* nano docker-compose.yml
+* `nano docker-compose.yml`
 
 ```
 version: "3.9"
@@ -249,9 +249,43 @@ COPY ./default.conf /etc/nginx/conf.d/default.conf
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/ba4a989f-d6fc-4cad-8301-fe003c2acac0)
 
-Head back to the docker-compose.yml file and add the following
-* `
+Head back to the docker-compose.yml file and add the following. Make sure to save and close the file.
+* `cd docker-compose`
+* `nano docker-compose.yml`
 
+```
+version: "3.9"
+services:
+   nginx:
+     build: ./nginx/
+     ports:
+       - 80:80
+  
+     volumes:
+         - ./php_code/:/var/www/html/
+
+   php:
+     build: ./php_code/
+     expose:
+       - 9000
+     volumes:
+        - ./php_code/:/var/www/html/
+```
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/97307681-1ff2-4c27-95ef-bc0f82eb7d0c)
+
+
+Make sure to be in the right directory and launch the containers
+* `cd ~/docker-project`
+* `docker-compose up -d`
+
+
+To make sure everything is up and running
+* `docker ps`
+
+
+Open a different VM that hosts Chrome or a web browser and access the PHP web content using the IP address of Docker-row.
+* `http://172.16.1.5`
 
 
 
