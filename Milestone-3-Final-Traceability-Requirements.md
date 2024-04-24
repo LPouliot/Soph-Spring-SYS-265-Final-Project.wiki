@@ -9,7 +9,6 @@
 * Group Policy completed
 * Final Documentation Complete
 
-## Delegations 
 
 ***
 # Final Milestone 03 Submission Video
