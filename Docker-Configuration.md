@@ -191,8 +191,53 @@ RUN docker-php-ext-enable mysqli
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/3fad438d-a36d-48e5-85a1-162eb7487b61)
 
+Create another directory but this time for Nginx
+* `mkdir ~/docker-project/nginx`
 
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/1ef2ad26-b970-44ea-b4ad-edf486bdd074)
 
+Add a new configuration file to run the PHP application. Then add the following configuration to the default.conf file
+* `nano ~/docker-project/nginx/default.conf`
+
+```
+server {  
+
+     listen 80 default_server;  
+     root /var/www/html;  
+     index index.html index.php;  
+
+     charset utf-8;  
+
+     location / {  
+      try_files $uri $uri/ /index.php?$query_string;  
+     }  
+
+     location = /favicon.ico { access_log off; log_not_found off; }  
+     location = /robots.txt { access_log off; log_not_found off; }  
+
+     access_log off;  
+     error_log /var/log/nginx/error.log error;  
+
+     sendfile off;  
+
+     client_max_body_size 100m;  
+
+     location ~ .php$ {  
+      fastcgi_split_path_info ^(.+.php)(/.+)$;  
+      fastcgi_pass php:9000;  
+      fastcgi_index index.php;  
+      include fastcgi_params;
+      fastcgi_read_timeout 300;
+      fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;  
+      fastcgi_intercept_errors off;  
+      fastcgi_buffer_size 16k;  
+      fastcgi_buffers 4 16k;  
+    }  
+
+     location ~ /.ht {  
+      deny all;  
+     }  
+```
 
 
 
