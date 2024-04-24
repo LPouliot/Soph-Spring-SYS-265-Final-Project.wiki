@@ -283,9 +283,14 @@ Make sure to be in the right directory and launch the containers
 To make sure everything is up and running
 * `docker ps`
 
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/f55ec03a-d9ac-4781-a18f-2905b8a467e8)
+
 
 Open a different VM that hosts Chrome or a web browser and access the PHP web content using the IP address of Docker-row.
 * `http://172.16.1.5`
+
+
+### **We are now working with the MariaDB Container**
 
 
 
