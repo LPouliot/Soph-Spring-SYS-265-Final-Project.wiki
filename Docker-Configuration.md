@@ -119,7 +119,9 @@ To verify that the installation was successful. Docker Compose should now be suc
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/85c1bb24-a478-471c-8409-6c7aad96611d)
 
+***
 
+## 
 
 
 
