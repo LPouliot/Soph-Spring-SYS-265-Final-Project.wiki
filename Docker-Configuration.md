@@ -81,10 +81,10 @@ Make sure you are about to install from the Docker repo instead of the default U
 Now it's time to install Docker
 * `sudo apt install docker-ce`
 
-Docker should now be installed, the daemon started, and the process enabled to start on boot. Check that it’s running
+Docker should now be installed, the daemon started, and the process enabled to start on boot. Check that it’s running. The output should be similar to the photo below, showing that the service is active and running. This should now give you not just the Docker service (daemon) but also the docker command line utility, or the Docker client.
 * `sudo systemctl status docker`
 
-![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/e388dfd6-f167-42e6-b5c3-94f9d2f4eb5d)
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/16ff9c45-372d-4416-baf7-4437d84bfb06)
 
 
 
