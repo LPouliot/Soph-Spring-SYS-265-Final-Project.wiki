@@ -75,8 +75,18 @@ Add the GPG key for the official Docker repository to your system
 Add the Docker repository to APT sources. This will also update our package database with the Docker packages from the newly added repo
 * `sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu focal stable"`
 
-Make sure you are about to install from the Docker repo instead of the default Ubuntu repo. You should notice that docker-ce is not installed, but the candidate for installation is from the Docker repository for Ubuntu 20.04 (focal)
+Make sure you are about to install from the Docker repo instead of the default Ubuntu repo. **You should notice that docker-ce is not installed, but the candidate for installation is from the Docker repository for Ubuntu 20.04 (focal)**
 * `apt-cache policy docker-ce`
+
+Now it's time to install Docker
+* `sudo apt install docker-ce`
+
+Docker should now be installed, the daemon started, and the process enabled to start on boot. Check that it’s running
+* `sudo systemctl status docker`
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/e388dfd6-f167-42e6-b5c3-94f9d2f4eb5d)
+
+
 
 
 
