@@ -86,6 +86,24 @@ Docker should now be installed, the daemon started, and the process enabled to s
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/16ff9c45-372d-4416-baf7-4437d84bfb06)
 
+***
+
+## Executing the Docker Command Without Sudo (Optional)
+
+If you want to avoid typing sudo whenever you run the docker command, add your username to the docker group
+* `sudo usermod -aG docker row`
+
+To apply for the new group membership, log out of the server and back in, or type the following
+* `su row`
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/d9937b8b-e23c-4717-89b2-79abf95d69e4)
+
+Now you should be added to the docker group
+* `groups`
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/5b79308b-bb28-4a65-b648-c86c6dcc4238)
+
+
 
 
 
