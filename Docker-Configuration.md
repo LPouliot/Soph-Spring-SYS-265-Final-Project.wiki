@@ -121,8 +121,14 @@ To verify that the installation was successful. Docker Compose should now be suc
 
 ***
 
-## 
+## Deploying PHP Web App with Docker Compose, Nginx, and MariaDB
 
+What was used:
+* [PHP](https://www.php.net/) for the web application (frontend)
+* [Nginx](https://www.nginx.com/) for the web server (backend)
+* [MariaDB](https://mariadb.org/) for the database
+* [Database](https://github.com/rapidcode-technologies-private-limited/php-e-commerce) used for the PHP web application
+* [Resource](https://medium.com/@tech_18484/deploying-a-php-web-app-with-docker-compose-nginx-and-mariadb-d61a84239c0d) used to help with the process
 
 
 
