@@ -104,6 +104,22 @@ Now you should be added to the docker group
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/5b79308b-bb28-4a65-b648-c86c6dcc4238)
 
 
+***
+
+## Installing Docker Compose
+
+The following command will download the 1.29.2 release and save the executable file at /usr/local/bin/docker-compose, which will make this software globally accessible as docker-compose. 
+* `sudo curl -L "https://github.com/docker/compose/releases/download/1.29.2/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose`
+
+Set the correct permissions so that the docker-compose command is executable
+* `sudo chmod +x /usr/local/bin/docker-compose`
+
+To verify that the installation was successful. Docker Compose should now be successfully installed on your system.
+* `docker-compose --version`
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/85c1bb24-a478-471c-8409-6c7aad96611d)
+
+
 
 
 
