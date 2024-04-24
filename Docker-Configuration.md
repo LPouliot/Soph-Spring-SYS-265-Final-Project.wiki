@@ -164,6 +164,36 @@ Verify that the Nginx container is up. The photo below shows the expected output
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/24470ddd-e315-446b-bc1a-830c2cd3ddb9)
 
 
+Open a different VM that hosts Chrome or a web browser and access the Nginx container using the IP address of Docker-row. There should be a website saying welcome to nginx
+* `http://172.16.1.5`
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/a2734305-286a-440d-8be1-8905034032fc)
+
+
+### **We are now working with the PHP Container**
+
+Head back into the Docker-row VM and create a new directory for PHP code 
+* `mkdir ~/docker-project/php_code`
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/c4f4edcd-661d-4436-a1be-9d637b728b3b)
+
+Now clone the PHP code into the new php_code directory. For this example, we will be using an example website that is provided in the resources list above. 
+* `git clone https://github.com/rapidcode-technologies-private-limited/php-e-commerce.git ~/docker-project/php_code/`
+
+Next, create a dockerfile for the PHP container. Add the following code and save the file
+* `nano ~/docker-project/php_code/Dockerfile`
+
+```
+FROM php:7.0-fpm
+RUN docker-php-ext-install mysqli pdo pdo_mysql
+RUN docker-php-ext-enable mysqli
+```
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/3fad438d-a36d-48e5-85a1-162eb7487b61)
+
+
+
+
 
 
 
