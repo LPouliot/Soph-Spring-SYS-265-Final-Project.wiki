@@ -48,6 +48,5 @@ This page includes the RVTM table, hyperlinks to verification tests, and hyperli
 
 ## Milestone 3
 
-
-![fLLXJzim4FsUNt7B5pO9qYH0OR1DC2ec9CRGCeIcRKAkuwQcZXqvxZ8qyTztJjBG5hnbMzGFwRkxz-wT7VkeD4IRUIwyZQanHNam61I2I8i4LEK3ekcKvyImhPIJJ9FSyxndN58nJnd0ApMPSCe62TFVcIu7f2W4fyHm9M_A6dlpaBsUd193ngHaNQRd6Mu4W-Hp4WztuPHB8k1Igrj63LmmKoazWr7J1cp1UovOQPHa46v_bV29aVm0tX](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/112894794/b946eb4b-9773-4d64-9f50-9a3e71243b25)
+![FLLXJZ~1](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/112894794/4f7ab69e-74c9-4cf0-bc6a-e96147c19451)
 
