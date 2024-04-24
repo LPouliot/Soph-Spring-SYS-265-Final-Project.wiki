@@ -152,19 +152,19 @@ services:
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/997b2059-a573-48d7-b99e-3a960fc7f1d1)
 
 
-Launch the Nginx container
+Launch the Nginx container.
 * `docker-compose up -d`
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/9b7cc9a5-6778-48a7-9c79-1243d58d8471)
 
 
-Verify that the Nginx container is up. The photo below shows the expected output
+Verify that the Nginx container is up. The photo below shows the expected output.
 * `docker ps`
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/24470ddd-e315-446b-bc1a-830c2cd3ddb9)
 
 
-Open a different VM that hosts Chrome or a web browser and access the Nginx container using the IP address of Docker-row. There should be a website saying welcome to nginx
+Open a different VM that hosts Chrome or a web browser and access the Nginx container using the IP address of Docker-row. There should be a website saying welcome to nginx.
 * `http://172.16.1.5`
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/a2734305-286a-440d-8be1-8905034032fc)
@@ -172,7 +172,7 @@ Open a different VM that hosts Chrome or a web browser and access the Nginx cont
 
 ### **We are now working with the PHP Container**
 
-Head back into the Docker-row VM and create a new directory for PHP code 
+Head back into the Docker-row VM and create a new directory for PHP code.
 * `mkdir ~/docker-project/php_code`
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/c4f4edcd-661d-4436-a1be-9d637b728b3b)
@@ -180,7 +180,7 @@ Head back into the Docker-row VM and create a new directory for PHP code
 Now clone the PHP code into the new php_code directory. For this example, we will be using an example website that is provided in the resources list above. 
 * `git clone https://github.com/rapidcode-technologies-private-limited/php-e-commerce.git ~/docker-project/php_code/`
 
-Next, create a dockerfile for the PHP container. Add the following code and save the file
+Next, create a dockerfile for the PHP container. Add the following code and save the file.
 * `nano ~/docker-project/php_code/Dockerfile`
 
 ```
@@ -191,12 +191,12 @@ RUN docker-php-ext-enable mysqli
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/3fad438d-a36d-48e5-85a1-162eb7487b61)
 
-Create another directory but this time for Nginx
+Create another directory but this time for Nginx. 
 * `mkdir ~/docker-project/nginx`
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/1ef2ad26-b970-44ea-b4ad-edf486bdd074)
 
-Add a new configuration file to run the PHP application. Then add the following configuration to the default.conf file
+Add a new configuration file to run the PHP application. Then add the following configuration to the default.conf file. Make sure to save and quit the file. 
 * `nano ~/docker-project/nginx/default.conf`
 
 ```
@@ -239,6 +239,18 @@ server {
      }  
 ```
 
+Now create a Dockerfile inside the nginx directory to copy the Nginx default config file. Then add the following to the file. Make sure to save and quit the file.
+* `nano ~/docker-project/nginx/Dockerfile`
+
+```
+FROM nginx
+COPY ./default.conf /etc/nginx/conf.d/default.conf
+```
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/ba4a989f-d6fc-4cad-8301-fe003c2acac0)
+
+Head back to the docker-compose.yml file and add the following
+* `
 
 
 
