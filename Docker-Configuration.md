@@ -130,9 +130,38 @@ What was used:
 * [Database](https://github.com/rapidcode-technologies-private-limited/php-e-commerce) used for the PHP web application
 * [Resource](https://medium.com/@tech_18484/deploying-a-php-web-app-with-docker-compose-nginx-and-mariadb-d61a84239c0d) used to help with the process
 
+### **We will be working with an Nginx Container first**
+
+Create a directory first, then navigate over to it
+* `mkdir ~/docker-project`
+* `cd docker-project`
+
+Create a docker-compose.yml file and enter the following. Make sure to save the file with ctrlX. This configuration ensures that the Nginx container runs on port 80.
+* nano docker-compose.yml
+
+```
+version: "3.9"
+services:
+    nginx:
+      image: nginx:latest
+      container_name: nginx-container
+      ports:
+       - 80:80
+```
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/997b2059-a573-48d7-b99e-3a960fc7f1d1)
 
 
+Launch the Nginx container
+* `docker-compose up -d`
 
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/9b7cc9a5-6778-48a7-9c79-1243d58d8471)
+
+
+Verify that the Nginx container is up. The photo below shows the expected output
+* `docker ps`
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/24470ddd-e315-446b-bc1a-830c2cd3ddb9)
 
 
 
