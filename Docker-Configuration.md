@@ -360,7 +360,7 @@ Then create a new user for the database
 * `CREATE USER 'row'@'%' IDENTIFIED BY "row123";`
 
 Now, grant all privileges to the new user
-* `GRANT ALL PRIVILEGES ON *.* TO 'rapidcode'@'%';`
+* `GRANT ALL PRIVILEGES ON *.* TO 'row'@'%';`
 * `FLUSH PRIVILEGES;`
 
 Make sure to see Query OK once all three commands above are completed
@@ -387,7 +387,15 @@ EOF
 Once everything is scripted, run the SQL script
 * `mariadb -u root -pmariadb < db-load-script.sql`
 
+Now fully exit the MariaDB CLI session
+* `exit`
 
+It's time to configure some PHP code. Head over to the php_code directory and enter the index.php. The username and password are being replaced with the username and password created above to connect to MariaDB. 
+* `nano ~/docker-project/php_code/php-e-commerce/index.php`
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/4f3c3653-b5e1-40c7-8c39-25fc47051d77)
+
+Check the URL that was being used prior and refresh it
 
 
 
