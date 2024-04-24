@@ -292,5 +292,105 @@ Open a different VM that hosts Chrome or a web browser and access the PHP web co
 
 ### **We are now working with the MariaDB Container**
 
+Edit the docker-compose.yml file to add an entry for a MariaDB container
+* `nano ~/docker-project/docker-compose.yml`
+
+```
+   db:    
+      image: mariadb  
+      volumes: 
+        -    mysql-data:/var/lib/mysql
+      environment:  
+       MYSQL_ROOT_PASSWORD: mariadb
+       MYSQL_DATABASE: ecomdb 
+
+
+volumes:
+    mysql-data:
+```
+
+Now this should be the final look of the entire docker-compose.yml file
+
+```
+version: "3.9"
+services:
+   nginx:
+     build: ./nginx/
+     ports:
+       - 80:80
+  
+     volumes:
+         - ./php_code/:/var/www/html/
+
+   php:
+     build: ./php_code/
+     expose:
+       - 9000
+     volumes:
+        - ./php_code/:/var/www/html/
+
+
+   db:    
+      image: mariadb  
+      volumes: 
+        -    mysql-data:/var/lib/mysql
+      environment:  
+       MYSQL_ROOT_PASSWORD: mariadb
+       MYSQL_DATABASE: ecomdb 
+
+
+volumes:
+    mysql-data:
+```
+
+Next run the command to update it
+* `docker-compose up -d`
+
+A session is going to be created in the MariaDB container, called a CLI session, which is MariaDB's command line. For [db container id or name], choose the container ID port of the MariaDB that was just installed. 
+* `docker exec -it [db container id or name] /bin/sh`
+
+The next few commands will be for the MariaDB CLI session
+
+Access MariaDB as the root user
+* `mariadb -u root -pmariadb` 
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/c8bf63c5-8f70-419a-ad46-021b228b0a2e)
+
+Then create a new user for the database
+* `CREATE USER 'row'@'%' IDENTIFIED BY "row123";`
+
+Now, grant all privileges to the new user
+* `GRANT ALL PRIVILEGES ON *.* TO 'rapidcode'@'%';`
+* `FLUSH PRIVILEGES;`
+
+Make sure to see Query OK once all three commands above are completed
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/86d3010e-421e-4089-bada-0f82b571776b)
+
+Now exit the MariaDB shell. However, you are still working with MariaDB. 
+* exit
+
+Creating an SQL called db-load-script.sql script to create a table and insert data into an already created database called ecombd, which can be found in the docker-compose.yml file.
+* `cat > db-load-script.sql <<-EOF`
+
+```
+USE ecomdb;
+CREATE TABLE products (id mediumint(8) unsigned NOT NULL auto_increment,Name varchar(255) default NULL,Price varchar(255) default NULL, ImageUrl varchar(255) default NULL,PRIMARY KEY (id)) AUTO_INCREMENT=1;
+
+INSERT INTO products (Name,Price,ImageUrl) VALUES ("Laptop","100","c-1.png"),("Drone","200","c-2.png"),("VR","300","c-3.png"),("Tablet","50","c-5.png"),("Watch","90","c-6.png"),("Phone Covers","20","c-7.png"),("Phone","80","c-8.png"),("Laptop","150","c-4.png");
+
+EOF
+```
+
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/66e39b1c-d435-41ea-9c45-fec2aca9b12d)
+
+Once everything is scripted, run the SQL script
+* `mariadb -u root -pmariadb < db-load-script.sql`
+
+
+
+
+
+
 
 
