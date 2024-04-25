@@ -79,6 +79,19 @@ Follow the rest of the installation wizard and when you reach the topology secec
 
 You should complete this installation with all green checkmarks.
 
+***
+
+# Group Policy Directories and Roaming Profiles
+
+To start this process we need to establish a computer OU. The group we want to establish will house our WKS01 and WKS02 machines. This is the OU we'll enact our Group Policies on.
+
+1. To start we have to open up Active Directory Users and Computers
+2. On the top bar click the new OU icon this will create a folder in your domain group.
+3. Next we have to move our WKS machines into this new OU. 
+
+
+Now we are going to create our Group Policy which is a combination of two templates. Looking at the Group Policy Management
+
 
 
 
