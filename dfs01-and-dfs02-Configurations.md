@@ -101,8 +101,12 @@ Now we are going to create our Group Policy which is a combination of two templa
 
 
 
-3.
-4.
+3. From this menu we can add our policies the path to add our set user home folder policy
+   * The path to add and edit is Computer Configuration > Administrative Template > System > User Profile then click set user home folder.
+   * The edititng window for these policies will look like this:
+<img width="683" alt="image" src="https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/112894794/a9ab1503-2bc5-4a82-a78d-fee177f5b17c">
+4. Hitting Okay and Apply will add this to our polciy. 
+5. In the same menu we can add our to
 
 
 
