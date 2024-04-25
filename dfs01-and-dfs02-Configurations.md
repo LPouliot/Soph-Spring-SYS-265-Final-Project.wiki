@@ -113,10 +113,14 @@ Now we are going to create our Group Policy which is a combination of two templa
 
 Our next policy will be Roaming Profiles this can be added simultaneously. This policy will create profiles in a remote space, this space being our network share. These will be user based profiles housing the computers directories on DFS remotely.
 
-1. From the same menu we left off on go to the same path Computer Configuration > Administrative Template > System >
+1. From the same menu we left off on go to the same path Computer Configuration > Administrative Template > System > User Profiles
 2. This time find the policy that starts with Set roaming profiles
 3. Enable policy and add our DFS netshare directory
 5. Add your dfs path with the `%USERNAME%` variable at the end
+
+Run the command `gpupdate /force` this will forceably update the policy on our OU groups. The population process will take some time at first.
+
+***
 
 
 
