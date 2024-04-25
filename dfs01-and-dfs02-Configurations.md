@@ -105,8 +105,18 @@ Now we are going to create our Group Policy which is a combination of two templa
    * The path to add and edit is Computer Configuration > Administrative Template > System > User Profile then click set user home folder.
    * The edititng window for these policies will look like this:
 <img width="683" alt="image" src="https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/112894794/a9ab1503-2bc5-4a82-a78d-fee177f5b17c">
-4. Hitting Okay and Apply will add this to our polciy. 
-5. In the same menu we can add our to
+
+4. Enable the policy then contuie on to the direcotry field
+5. Use the netshare directory
+6. At the end of the direcotry address add `\%USERNAME%` it should look like this `\\dfs-domain\dfs\%USERNAME%`
+7. Hitting Okay and Apply will add this to our polciy. 
+
+Our next policy will be Roaming Profiles this can be added simultaneously. This policy will create profiles in a remote space, this space being our network share. These will be user based profiles housing the computers directories on DFS remotely.
+
+1. From the same menu we left off on go to the same path Computer Configuration > Administrative Template > System >
+2. This time find the policy that starts with Set roaming profiles
+3. Enable policy and add our DFS netshare directory
+5. Add your dfs path with the `%USERNAME%` variable at the end
 
 
 
