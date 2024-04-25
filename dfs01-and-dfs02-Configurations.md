@@ -90,9 +90,19 @@ To start this process we need to establish a computer OU. The group we want to e
 3. Next we have to move our WKS machines into this new OU. 
 
 
-Now we are going to create our Group Policy which is a combination of two templates. Looking at the Group Policy Management
+Now we are going to create our Group Policy which is a combination of two templates. Looking at the Group Policy Management this is what the folder structure should look like. Our `WKS Computer` OU can be seen in the the sidebar.
+
+<img width="282" alt="image" src="https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/112894794/93b5a3cb-9fc8-4722-a633-618857029547">
+
+1. By right clicking our WKS OU and clicking the Create GPO option in the dropdown menu we can start creating the policy
+2. We have to name it and after youre prompted with the policy management editor
+
+<img width="683" alt="image" src="https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/112894794/2a534c4c-52fe-4751-9dba-32034d645fb6">
 
 
+
+3.
+4.
 
 
 
