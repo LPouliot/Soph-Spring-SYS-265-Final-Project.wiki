@@ -122,6 +122,9 @@ Run the command `gpupdate /force` this will forceably update the policy on our O
 
 ***
 
+# Group Policy Corporate Wallpaper
+
+# Group Policy Remote Desktop
 
 
 
