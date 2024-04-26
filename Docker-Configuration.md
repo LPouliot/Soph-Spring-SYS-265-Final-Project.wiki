@@ -108,6 +108,13 @@ Now you should be added to the docker group
 
 ## Installing Docker Compose
 
+***
+### Reminder:
+
+As this task will be using version 3.9, docker-compose version will not work. Instead, docker compose without the dash will work with the newer versions
+
+***
+
 The following command will download the 1.29.2 release and save the executable file at /usr/local/bin/docker-compose, which will make this software globally accessible as docker-compose. 
 * `sudo curl -L "https://github.com/docker/compose/releases/download/1.29.2/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose`
 
@@ -344,7 +351,7 @@ volumes:
 ```
 
 Next run the command to update it
-* `docker compose up`
+* `docker compose up -d`
 
 A session is going to be created in the MariaDB container, called a CLI session, which is MariaDB's command line. For [db container id or name], choose the container ID port of the MariaDB that was just installed. 
 * `docker exec -it [db container id or name] /bin/sh`
