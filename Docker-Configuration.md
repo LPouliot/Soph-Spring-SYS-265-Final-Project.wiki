@@ -364,7 +364,7 @@ Access MariaDB as the root user
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/c8bf63c5-8f70-419a-ad46-021b228b0a2e)
 
 Then create a new user for the database
-* `CREATE USER 'row'@'%' IDENTIFIED BY "row123";`
+* `CREATE USER 'backrow'@'%' IDENTIFIED BY "backrow123";`
 
 Now, grant all privileges to the new user
 * `GRANT ALL PRIVILEGES ON *.* TO 'row'@'%';`
