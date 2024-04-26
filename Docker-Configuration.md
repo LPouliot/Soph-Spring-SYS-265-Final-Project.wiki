@@ -404,6 +404,8 @@ It's time to configure some PHP code. Head over to the php_code directory and en
 
 Check the URL that was being used prior and refresh it
 
+![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/f92441bf-dea0-4584-9bc2-471b9fc4a48c)
+
 
 
 
