@@ -153,7 +153,7 @@ services:
 
 
 Launch the Nginx container.
-* `docker-compose up -d`
+* `docker compose up`
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/9b7cc9a5-6778-48a7-9c79-1243d58d8471)
 
@@ -277,7 +277,7 @@ services:
 
 Make sure to be in the right directory and launch the containers
 * `cd ~/docker-project`
-* `docker-compose up -d`
+* `docker compose up -d`
 
 
 To make sure everything is up and running
@@ -344,7 +344,7 @@ volumes:
 ```
 
 Next run the command to update it
-* `docker-compose up -d`
+* `docker compose up`
 
 A session is going to be created in the MariaDB container, called a CLI session, which is MariaDB's command line. For [db container id or name], choose the container ID port of the MariaDB that was just installed. 
 * `docker exec -it [db container id or name] /bin/sh`
