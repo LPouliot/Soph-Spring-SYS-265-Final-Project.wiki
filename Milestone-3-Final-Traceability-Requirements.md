@@ -28,7 +28,7 @@ https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113316987/d
 
 # RVTM 7 
 
-Docker and Docker Compose have been installed in the Docker01-row VM. This video also displays the installation of a website backed with PHP, Docker Compose, Nginx, and MariaDB.
+[Docker and Docker Compose](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Docker-Configuration) have been configured and installed in the Docker01-row VM. This video also displays the installation of a website backed with PHP, Docker Compose, Nginx, and MariaDB.
 
 
 
