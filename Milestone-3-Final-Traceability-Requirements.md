@@ -26,7 +26,7 @@ All Windows machines and one Linux VM must be joined to the backrow.local domain
 
 https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113316987/dc595412-dd78-4622-8f03-d2f1ef7659a5
 
-# RVTM 7 
+# RVTM 7.1 
 
 [Docker and Docker Compose](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Docker-Configuration) have been configured and installed in the Docker01-row VM. This video also displays the installation of a website backed with PHP, Docker Compose, Nginx, and MariaDB.
 
