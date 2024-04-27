@@ -134,5 +134,5 @@ Run the command `gpupdate /force` this will forceably update the policy on our O
 5. After hitting edit the popup will look the same as previous policies. Make sure its enabled
 6. There are no other parameters for this policy so hit apply then okay.
 
-Run the command `gpupdate /force` this will forceably update the policy on our OU groups. The WKS boxes should now be able to remote desktop each other exclusively. 
+Run the command `gpupdate /force` on wks01 and wks02, this will forceably update the policy on our OU groups. The WKS boxes should now be able to remote desktop each other exclusively. 
 
