@@ -26,11 +26,9 @@ All Windows machines and one Linux VM must be joined to the backrow.local domain
 
 https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113316987/dc595412-dd78-4622-8f03-d2f1ef7659a5
 
-# RVTM 6
+# RVTM 6.1
 
 https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/112894794/1643f804-0b06-469e-a081-4e50ae40a7d9
-
-
 
 
 # RVTM 7.1 
@@ -38,6 +36,12 @@ https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/112894794/1
 [Docker and Docker Compose](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Docker-Configuration) have been configured and installed in the Docker01-row VM. This video also displays the installation of a website backed with PHP, Docker Compose, Nginx, and MariaDB.
 
 https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/9aa20154-7dcb-49cf-9cf2-60bc87056d02
+
+# RVTM 8.1
+
+# RVTM 9.1
+
+# RVTM 10.1
 
 # RVTM 13.1
 Use Ansible to [add a new Linux local user](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Mgmt02-Configuration#use-ansible-to-add-a-new-linux-local-user) that can be an SSH user or one with a password.
