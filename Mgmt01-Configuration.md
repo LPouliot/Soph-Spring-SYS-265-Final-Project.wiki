@@ -90,7 +90,21 @@ Go into Forward Lookup Zone > backrow.local
 
 ![image](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/5b3e4a97-6325-4613-8c4f-b60413783ac0)
 
+# AD Linux Security Group
 
+Creating a security group to be used specifically on Llinux machines using our Active Directory Users and Computers tool.
+
+1. Create a new group in our domains User OU, title this linux-admins
+2. Add users that you want to have these privileges 
+3. Click Apply then OK
+
+Now with our Security group stated we need to add them to the sudoers on our chosen Linux box.
+
+1. Login in and run the command `sudo visudo`
+   * This command will all us to edit the sudoers without directly opening the /etc/sudoers file.
+2. The line that needs to be added to allow for the security group is `%linux-admins@domainname.local ALL=(ALL) ALL`
+
+After this has been written using `:w` then your privledges have been enacted.
 
 
 
