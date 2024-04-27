@@ -53,7 +53,7 @@ Now, make sure you can open the DFS Management Console under file & storage serv
 
 We need to establish a DFS Namespace on our `mgmnt01-row` box. This box will be our namespace server.
 
-First we need to access our DFS Management from Server Manager. This should be accesible through the tools dropdown.
+First we need to access our `DFS Management` from Server Manager. This should be accessible through the tools dropdown.
 
 On the right hand side there should be some option one being `New Namespace`. Clicking this will start a Installation Wizard for a new namespace.
 
@@ -77,11 +77,11 @@ Adding our df01 and dfs02 to the DFS Namespace we just created. This will prompt
 
 Follow the rest of the installation wizard and when you reach the topology secection make sure its set to Full mesh
 
-You should complete this installation with all green checkmarks.
+You should complete this installation with all green check marks.
 
 ***
 
-# Group Policy Directories and Roaming Profiles
+# Group Policy: Home Directories and Roaming Profiles
 
 To start this process we need to establish a computer OU. The group we want to establish will house our WKS01 and WKS02 machines. This is the OU we'll enact our Group Policies on.
 
@@ -90,7 +90,7 @@ To start this process we need to establish a computer OU. The group we want to e
 3. Next we have to move our WKS machines into this new OU. 
 
 
-Now we are going to create our Group Policy which is a combination of two templates. Looking at the Group Policy Management this is what the folder structure should look like. Our `WKS Computer` OU can be seen in the the sidebar.
+Now we are going to create our Group Policy which will house our Home Folder Re-location and Roaming Profiles policy. Looking at the Group Policy Management this is what the folder structure should look like. Our `WKS Computer` OU can be seen in the the sidebar.
 
 <img width="282" alt="image" src="https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/112894794/93b5a3cb-9fc8-4722-a633-618857029547">
 
@@ -103,13 +103,14 @@ Now we are going to create our Group Policy which is a combination of two templa
 
 3. From this menu we can add our policies the path to add our set user home folder policy
    * The path to add and edit is Computer Configuration > Administrative Template > System > User Profile then click set user home folder.
-   * The edititng window for these policies will look like this:
+   * The editing window for these policies will look like this:
 <img width="683" alt="image" src="https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/112894794/a9ab1503-2bc5-4a82-a78d-fee177f5b17c">
 
 4. Enable the policy then continue on to the directory field
 5. Use the netshare directory
-6. At the end of the direcotry address add `\%USERNAME%` it should look like this `\\dfs-domain\dfs\%USERNAME%`
-7. Hitting Okay and Apply will add this to our polciy. 
+6. At the end of the directory address add `\%USERNAME%` it should look like this `\\dfs-domain\dfs\%USERNAME%`
+   * This `%USERNAME%` acts as a variable for the user to be given there own folder. The user will change and this variable accounts for that.
+7. Hitting Okay and Apply will add this to our policy. 
 
 Our next policy will be Roaming Profiles this can be added simultaneously. This policy will create profiles in a remote space, this space being our network share. These will be user based profiles housing the computers directories on DFS remotely.
 
