@@ -32,8 +32,6 @@ https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113316987/d
 
 
 
-
-
 # RVTM 13.1
 Use Ansible to [add a new Linux local user](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Mgmt02-Configuration#use-ansible-to-add-a-new-linux-local-user) that can be an SSH user or one with a password.
 
