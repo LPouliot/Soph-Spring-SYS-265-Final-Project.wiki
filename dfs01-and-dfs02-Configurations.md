@@ -122,7 +122,6 @@ Run the command `gpupdate /force` this will forceably update the policy on our O
 
 ***
 
-# Group Policy Corporate Wallpaper
 
 # Group Policy Remote Desktop
 
@@ -136,3 +135,33 @@ Run the command `gpupdate /force` this will forceably update the policy on our O
 
 Run the command `gpupdate /force` on wks01 and wks02, this will forceably update the policy on our OU groups. The WKS boxes should now be able to remote desktop each other exclusively. 
 
+# Group Policy Corporate Wallpaper
+
+This GPO requires an image that is in a location accessible for all users so that our wallpaper can taken without special permissions. Our .jpg lives on our DFS share. It has a network address rather than a local address. 
+
+Open up the dfs share and put the .jpg into that folder and copy that network address to be used later in the GPO process.
+
+For this GPO we need a file structure so that a wallpaper can be placed on MGMT01 , WKS01, and WKS02. This needs to be done so that our Remote Desktop policy doesn't carry over to MGMT01.
+
+
+To do this we need to create a new OU.
+
+1. Create a new OU that is titled Corporate Wallpaper
+2. We need to move MGMT01 into this new OU
+3. Then we need to move our previously created WKS OU into our Corporate Wallpaper OU
+4. Exit Active Directory Users and Computers and open up Group Policy Management
+5. Right click our Corporate Wallpaper OU in the side bar and select Create a GPO in this domain, and Link it here. Name it Corporate Wallpaper
+6. Once created right click and select edit
+7. The path our policy is located is User Configuration > Policies > Administrative Templates > Desktop > Desktop from the selection choose Desktop Wallpaper and click edit policy settings
+8. In the pop up youll be prompted to enable and add a path to the image. Enable the policy and paste our network path to the wallpaper, press apply then OK
+
+For this GPO we need to identify computers rather than users and the way this is done in Group Policy is by using Loopback processing. This policy allows us to specify that this GPO needs to be applied to computers. Adding this policy to the current one is the same basic process.
+
+1. In our Group Policy Editor for Corporate Wallpaper we need to find the Loopback policy
+2. This policy is found in Computer Configuration > Policies > Administrative Templates > System > Group Policy 
+3. In the selection find the policy titiled Configure user Group Policy loopback processing mode
+4. Click edit policy settings and the same pop up options box will appear
+5. Just click Enable and make sure the mode is Replace 
+6. Hit Apply then OK and exit
+
+For the quickest implementation of the wallpapers the `gpupdate /force` command should be used and a restart of the workstations.
