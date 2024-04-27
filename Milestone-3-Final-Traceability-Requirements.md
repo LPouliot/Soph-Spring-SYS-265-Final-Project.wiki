@@ -27,27 +27,32 @@ All Windows machines and one Linux VM must be joined to the backrow.local domain
 https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113316987/dc595412-dd78-4622-8f03-d2f1ef7659a5
 
 # RVTM 6.1
+The Linux security group that's configured will be able to sudo in a domain joined linux system. This video shows the AD group configuration and the code added to the sudoers file on the domain joined system. 
 
 https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/112894794/1643f804-0b06-469e-a081-4e50ae40a7d9
 
 
 # RVTM 7.1 
 
+
 [Docker and Docker Compose](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Docker-Configuration) have been configured and installed in the Docker01-row VM. This video also displays the installation of a website backed with PHP, Docker Compose, Nginx, and MariaDB.
 
 https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113251856/9aa20154-7dcb-49cf-9cf2-60bc87056d02
 
 # RVTM 8.1
+The policy being demonstrated shows the remote desktop capabilities of the `WKS01` + `WKS02` and how that policy is configured in `MGMT01`. This is done through Group Policy Management
 
 https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/112894794/08a55f5b-cc71-4ec5-bdf3-9c55a7bf65e6
 
 
 # RVTM 9.1
+This video demonstrated the location for the wallpaper file and the policy that allows us to load a new wallpaper for WKS01 + WKS02 + MGMT01. This also shows the file structure so these policies don't conflict with previously made ones.
 
 https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/112894794/7f9d4103-4338-4143-8457-be22a67c30cb
 
 
 # RVTM 10.1
+DFS based profiles are shown along with their new directory in the our network share. The combined policies allow for profile roaming and directory relocation. The OU that houses our WKS01 + WKS02 computers is also discussed.
 
 https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/112894794/7942fd59-72e8-4b8c-8708-a52316085f6d
 
