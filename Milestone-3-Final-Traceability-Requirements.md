@@ -26,7 +26,7 @@ All Windows machines and one Linux VM must be joined to the backrow.local domain
 
 https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113316987/dc595412-dd78-4622-8f03-d2f1ef7659a5
 
-#RVTM 6
+# RVTM 6
 
 https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/112894794/1643f804-0b06-469e-a081-4e50ae40a7d9
 
