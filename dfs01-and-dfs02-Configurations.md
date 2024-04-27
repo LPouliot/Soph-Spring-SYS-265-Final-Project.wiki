@@ -95,7 +95,7 @@ Now we are going to create our Group Policy which is a combination of two templa
 <img width="282" alt="image" src="https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/112894794/93b5a3cb-9fc8-4722-a633-618857029547">
 
 1. By right clicking our WKS OU and clicking the Create GPO option in the dropdown menu we can start creating the policy
-2. We have to name it and after youre prompted with the policy management editor
+2. We have to name it and after your prompted with the policy management editor
 
 <img width="683" alt="image" src="https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/112894794/2a534c4c-52fe-4751-9dba-32034d645fb6">
 
@@ -106,7 +106,7 @@ Now we are going to create our Group Policy which is a combination of two templa
    * The edititng window for these policies will look like this:
 <img width="683" alt="image" src="https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/112894794/a9ab1503-2bc5-4a82-a78d-fee177f5b17c">
 
-4. Enable the policy then contuie on to the direcotry field
+4. Enable the policy then continue on to the directory field
 5. Use the netshare directory
 6. At the end of the direcotry address add `\%USERNAME%` it should look like this `\\dfs-domain\dfs\%USERNAME%`
 7. Hitting Okay and Apply will add this to our polciy. 
@@ -114,7 +114,7 @@ Now we are going to create our Group Policy which is a combination of two templa
 Our next policy will be Roaming Profiles this can be added simultaneously. This policy will create profiles in a remote space, this space being our network share. These will be user based profiles housing the computers directories on DFS remotely.
 
 1. From the same menu we left off on go to the same path Computer Configuration > Administrative Template > System > User Profiles
-2. This time find the policy that starts with Set roaming profiles
+2. This time find the policy that starts with Set roaming profiles and click edit
 3. Enable policy and add our DFS netshare directory
 5. Add your dfs path with the `%USERNAME%` variable at the end
 
@@ -126,5 +126,13 @@ Run the command `gpupdate /force` this will forceably update the policy on our O
 
 # Group Policy Remote Desktop
 
+1. Starting in Group Policy Management Editor, you need to locate our WKS OU
+2. By right clicking our WKS OU and clicking the Create GPO option in the drop down menu we can start creating the Remote Desktop policy
+2. We have to name it and after your prompted with the policy management editor
+4. We need to find the policy which is located at Computer Configuration > Policies > Administrative Templates > Windows Components > Remote Desktop Services > Remote Desktop Session Host > Connections
+5. This will open up a policy list and from this list we need to choose "Allow users to connect remotely by using Remote Desktop Services" then click edit
+5. After hitting edit the popup will look the same as previous policies. Make sure its enabled
+6. There are no other parameters for this policy so hit apply then okay.
 
+Run the command `gpupdate /force` this will forceably update the policy on our OU groups. The WKS boxes should now be able to remote desktop each other exclusively. 
 
