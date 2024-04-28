@@ -20,6 +20,8 @@ https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113316987/f
 https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/assets/113316987/d5052e5f-74ad-47d5-a292-baa47eceb625
 
 
+
+
 ***
 # RVTM 3.2 and 11.1
 [MGMT2](https://github.com/LPouliot/Soph-Spring-SYS-265-Final-Project/wiki/Mgmt02-Configuration) will be an Ansible controller system that can control your entire domain, with the exception of Windows workstations and the firewall. Here I demonstrate Ansible control over dfs01-row, dfs02-row, and docker01-row. 
